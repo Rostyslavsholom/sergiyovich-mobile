@@ -1,0 +1,66 @@
+export type Question = {
+  id: string;
+  prompt: string;
+  explanation: string;
+  source: string;
+} & (
+  | {
+      type: "choice" | "image";
+      options: { id: string; text: string }[];
+      answer: string;
+      image?: "fuel";
+      alternative?: string;
+    }
+  | { type: "boolean"; answer: boolean }
+  | { type: "number"; min: number; max: number; unit: string }
+);
+export interface Lesson {
+  id: string;
+  articleId: string;
+  title: string;
+  subtitle: string;
+  category: string;
+  minutes: number;
+  cover: "ocean" | "fuel" | "space" | "brain";
+  paragraphs: string[];
+  takeaway: string;
+  source: string;
+  questions: Question[];
+}
+export type Answer = string | boolean | number | null;
+export type Feedback = { answer: Answer; correct: boolean | null };
+export interface Session {
+  id: string;
+  day: string;
+  lessonIds: string[];
+  lessonIndex: number;
+  questionIndex: number;
+  phase: "lesson" | "question" | "feedback" | "result" | "done";
+  answers: Record<string, Feedback>;
+  kind: "daily" | "single" | "practice" | "game";
+  awardedLessonIds: string[];
+}
+export interface Progress {
+  version: 1;
+  onboarded: boolean;
+  interests: string[];
+  theme: "system" | "dark" | "light";
+  saved: string[];
+  read: string[];
+  completed: Record<string, string>;
+  days: string[];
+  awards: Record<string, number>;
+  session: Session | null;
+}
+export const initialProgress: Progress = {
+  version: 1,
+  onboarded: false,
+  interests: [],
+  theme: "system",
+  saved: [],
+  read: [],
+  completed: {},
+  days: [],
+  awards: {},
+  session: null,
+};
