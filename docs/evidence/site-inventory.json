@@ -1,0 +1,653 @@
+{
+  "commit": "a34b1b974b820fd4777e7f7677261445fcc9e1d8",
+  "count": 62,
+  "categories": {
+    "everyday": 10,
+    "science": 11,
+    "transport": 9,
+    "history": 9,
+    "technology": 12,
+    "human": 10,
+    "culture": 1
+  },
+  "statuses": {
+    "published": 60,
+    "draft": 2
+  },
+  "uniqueIds": 62,
+  "uniqueSlugs": 62,
+  "approved": 60,
+  "verified": 60,
+  "htmlArticles": 62,
+  "rows": [
+    {
+      "stableId": "article-bread-fridge",
+      "slug": "bread-fridge",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/bread-fridge.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-octopus",
+      "slug": "octopus-three-hearts-blue-blood",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/octopus-hearts.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-hexagonal-honeycomb",
+      "slug": "hexagonal-honeycomb",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/hexagonal-honeycomb.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-black-hole-observation",
+      "slug": "black-hole-observation",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/black-hole-observation.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-washing-raw-chicken",
+      "slug": "washing-raw-chicken",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/washing-raw-chicken.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-octane-rating",
+      "slug": "octane-rating",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/octane-rating.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-stonehenge-stones",
+      "slug": "stonehenge-stones",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/stonehenge-stones.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-food-canning-history",
+      "slug": "food-canning-history",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/food-canning-history.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-raindrop-falling-speed",
+      "slug": "raindrop-falling-speed",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/raindrop-falling-speed.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-powerbank-capacity",
+      "slug": "powerbank-capacity",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/powerbank-capacity.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-confirmation-bias",
+      "slug": "confirmation-bias",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/confirmation-bias.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-pink-salt",
+      "slug": "pink-salt",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/pink-salt.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-superglue",
+      "slug": "superglue",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/superglue.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-speed-of-light-limit",
+      "slug": "speed-of-light-limit",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/speed-of-light-limit.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-wd40",
+      "slug": "wd-40-how-it-works",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/wd40.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-airplane-windows",
+      "slug": "airplane-windows",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/airplane-windows.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-reboiling-water",
+      "slug": "reboiling-water",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/reboiling-water.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-bubble-wrap-history",
+      "slug": "bubble-wrap-history",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/bubble-wrap-history.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-defrost-meat",
+      "slug": "defrost-meat",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/defrost-meat.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-leaning-tower-pisa",
+      "slug": "leaning-tower-pisa",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/leaning-tower-pisa.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-water-freezes-expands",
+      "slug": "water-freezes-expands",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/water-freezes-expands.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "demo-004",
+      "slug": "bathroom-mold",
+      "category": "everyday",
+      "status": "draft",
+      "editorApproved": "false",
+      "factCheckStatus": "pending",
+      "file": "src/content/articles/bathroom-mold.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-qwerty-keyboard",
+      "slug": "qwerty-keyboard",
+      "category": "culture",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/qwerty-keyboard.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-tire-pressure",
+      "slug": "tire-pressure",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/tire-pressure.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-cleopatra-pyramids",
+      "slug": "cleopatra-pyramids",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/cleopatra-pyramids.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-white-airplanes",
+      "slug": "white-airplanes",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/white-airplanes.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-orange-carrots",
+      "slug": "orange-carrots",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/orange-carrots.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-embossed-bank-cards",
+      "slug": "embossed-bank-cards",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/embossed-bank-cards.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "demo-003",
+      "slug": "deodorants",
+      "category": "everyday",
+      "status": "draft",
+      "editorApproved": "false",
+      "factCheckStatus": "pending",
+      "file": "src/content/articles/deodorants.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-overnight-phone-charging",
+      "slug": "overnight-phone-charging",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/overnight-phone-charging.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-seatbelt-locking",
+      "slug": "seatbelt-locking",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/seatbelt-locking.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-barnum-effect",
+      "slug": "barnum-effect",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/barnum-effect.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-survivorship-bias",
+      "slug": "survivorship-bias",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/survivorship-bias.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-pareidolia",
+      "slug": "pareidolia",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/pareidolia.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-cocktail-party-effect",
+      "slug": "cocktail-party-effect",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/cocktail-party-effect.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-penicillin-discovery",
+      "slug": "penicillin-discovery",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/penicillin-discovery.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-brown-white-sugar",
+      "slug": "brown-white-sugar",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/brown-white-sugar.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-round-manhole-covers",
+      "slug": "round-manhole-covers",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/round-manhole-covers.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-mushrooms",
+      "slug": "mushrooms",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/mushrooms.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-antifreeze-color",
+      "slug": "antifreeze-color",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/antifreeze-color.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-viking-helmets",
+      "slug": "viking-helmets",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/viking-helmets.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-flavor-and-smell",
+      "slug": "flavor-and-smell",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/flavor-and-smell.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-great-stink-london",
+      "slug": "great-stink-london",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/great-stink-london.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-microwave-heating",
+      "slug": "microwave-heating",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/microwave-heating.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-ocean-blue",
+      "slug": "ocean-blue",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/ocean-blue.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-fuel-nozzle-shutoff",
+      "slug": "fuel-nozzle-shutoff",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/fuel-nozzle-shutoff.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-recorded-voice",
+      "slug": "recorded-voice",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/recorded-voice.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-barcode",
+      "slug": "barcode",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/barcode.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-escalator-grooves",
+      "slug": "escalator-grooves",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/escalator-grooves.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-inattentional-blindness",
+      "slug": "inattentional-blindness",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/inattentional-blindness.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-flight-recorder",
+      "slug": "flight-recorder",
+      "category": "history",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/flight-recorder.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-airplane-food",
+      "slug": "airplane-food",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/airplane-food.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-why-tires-black",
+      "slug": "why-tires-black",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/why-tires-black.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-qr-code",
+      "slug": "qr-code",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/qr-code.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-instant-coffee",
+      "slug": "instant-coffee",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/instant-coffee.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-lifepo4-agm",
+      "slug": "lifepo4-agm",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/lifepo4-agm.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-inverter-air-conditioner",
+      "slug": "inverter-air-conditioner",
+      "category": "technology",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/inverter-air-conditioner.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-soap-cleaning",
+      "slug": "soap-cleaning",
+      "category": "everyday",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/soap-cleaning.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-spotlight-effect",
+      "slug": "spotlight-effect",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/spotlight-effect.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-music",
+      "slug": "music-autobiographical-memory",
+      "category": "human",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/music-memories.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-air-recirculation",
+      "slug": "air-recirculation",
+      "category": "transport",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/air-recirculation.md",
+      "containsHtml": true
+    },
+    {
+      "stableId": "article-living-soil",
+      "slug": "living-soil",
+      "category": "science",
+      "status": "published",
+      "editorApproved": "true",
+      "factCheckStatus": "verified",
+      "file": "src/content/articles/living-soil.md",
+      "containsHtml": true
+    }
+  ],
+  "publishedCategories": {
+    "everyday": 8,
+    "science": 11,
+    "transport": 9,
+    "history": 9,
+    "technology": 12,
+    "human": 10,
+    "culture": 1
+  }
+}

@@ -1,0 +1,808 @@
+[
+  {
+    "id": "kinnu",
+    "url": "https://kinnu.xyz/",
+    "checkedAt": "2026-12-08T19:21:46.467537+00:00",
+    "status": 200,
+    "finalUrl": "https://www.kinnu.xyz/",
+    "preview": "Kinnu - The power to learn anything you want Kinnu Mission | Our Products | Voices | History | Team | Join Us The power "
+  },
+  {
+    "id": "imprint",
+    "url": "https://imprintapp.com/",
+    "checkedAt": "2026-12-08T19:21:46.468358+00:00",
+    "status": 200,
+    "finalUrl": "https://www.imprintapp.com/",
+    "preview": "Imprint: Learn Visually ABOUT CAREERS CONTACT US FAQ LOG IN Get Imprint See Psychology in a whole new way. The world's m"
+  },
+  {
+    "id": "nibble",
+    "url": "https://nibble-app.com/",
+    "checkedAt": "2026-12-08T19:21:46.469213+00:00",
+    "status": 200,
+    "finalUrl": "https://nibble-app.com/",
+    "preview": "Nibble - The Microlearning App for Curious Minds Turn your curiosity into knowledge. Start here → Blog News Dig It Up Ex"
+  },
+  {
+    "id": "brilliant",
+    "url": "https://brilliant.org/",
+    "checkedAt": "2026-12-08T19:21:46.469576+00:00",
+    "status": 200,
+    "finalUrl": "https://brilliant.org/",
+    "preview": "Brilliant | Your Personal Tutor for Math and Coding Review my homework Assessments Schools Sign in Your personal tutor f"
+  },
+  {
+    "id": "deepstash",
+    "url": "https://deepstash.com/",
+    "checkedAt": "2026-12-08T19:21:46.469939+00:00",
+    "status": 200,
+    "finalUrl": "https://deepstash.com/",
+    "preview": "Deepstash — Replace doomscrolling with microlearning! Topics Discover Writers Get started Log in Welcome to the 1% Stop "
+  },
+  {
+    "id": "headway",
+    "url": "https://makeheadway.com/",
+    "checkedAt": "2026-12-08T19:21:46.470616+00:00",
+    "status": 200,
+    "finalUrl": "https://makeheadway.com/",
+    "preview": "Headway — #1 Most Downloaded Book Summary App Get a learning plan built around you. Start here → Topics Self-growth Apps"
+  },
+  {
+    "id": "duolingo",
+    "url": "https://www.duolingo.com/",
+    "checkedAt": "2026-12-08T19:21:46.817901+00:00",
+    "status": 200,
+    "finalUrl": "https://www.duolingo.com/",
+    "preview": "Duolingo"
+  },
+  {
+    "id": "trivia",
+    "url": "https://www.triviacrack.com/",
+    "checkedAt": "2026-12-08T19:21:46.825413+00:00",
+    "status": 200,
+    "finalUrl": "http://triviacrack.com/",
+    "preview": "Trivia Crack"
+  },
+  {
+    "id": "prometheus",
+    "url": "https://prometheus.org.ua/",
+    "checkedAt": "2026-12-08T19:21:46.859404+00:00",
+    "status": 200,
+    "finalUrl": "https://prometheus.org.ua/",
+    "preview": "Prometheus – Найбільша платформа онлайн-курсів в Україні Увійти Приєднатися Каталог Курси Всі курси Безплатні Prometheus"
+  },
+  {
+    "id": "mova",
+    "url": "https://ukr-mova.in.ua/",
+    "checkedAt": "2026-12-08T19:21:46.993005+00:00",
+    "status": 200,
+    "finalUrl": "https://ukr-mova.in.ua/",
+    "preview": "Мова – ДНК нації: правила української мови в картинках Перейти до змісту Бібліотека Вправи Диктанти Перевірка Блог Про н"
+  },
+  {
+    "id": "learningapps",
+    "url": "https://learningapps.org/",
+    "checkedAt": "2026-12-08T19:21:47.058571+00:00",
+    "status": 200,
+    "finalUrl": "https://learningapps.org/",
+    "preview": "LearningApps.org - interaktive und multimediale Lernbausteine LearningApps.org - interaktive und multimediale Lernbauste"
+  },
+  {
+    "id": "expo-latest",
+    "url": "https://registry.npmjs.org/expo/latest",
+    "checkedAt": "2026-12-08T19:21:47.115898+00:00",
+    "status": 200,
+    "finalUrl": "https://registry.npmjs.org/expo/latest",
+    "preview": "{\"bin\":{\"expo\":\"bin/cli\",\"fingerprint\":\"bin/fingerprint\",\"expo-modules\":\"bin/modules\",\"expo-modules-autolinking\":\"bin/au"
+  },
+  {
+    "id": "expo-tags",
+    "url": "https://registry.npmjs.org/-/package/expo/dist-tags",
+    "checkedAt": "2026-12-08T19:21:47.214607+00:00",
+    "status": 200,
+    "finalUrl": "https://registry.npmjs.org/-/package/expo/dist-tags",
+    "preview": "{\"sdk-52\":\"52.0.49\",\"sdk-53\":\"53.0.27\",\"canary-sdk-55\":\"55.0.3-canary-20260429-a5e59cf\",\"canary-sdk-56\":\"56.0.6-canary-2"
+  },
+  {
+    "id": "expo-matrix",
+    "url": "https://docs.expo.dev/versions/latest/",
+    "checkedAt": "2026-12-08T19:21:47.326938+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/versions/latest/",
+    "preview": "Expo SDK reference - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documentation is"
+  },
+  {
+    "id": "expo-go",
+    "url": "https://docs.expo.dev/get-started/start-developing/",
+    "checkedAt": "2026-12-08T19:21:47.374908+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/get-started/start-developing/",
+    "preview": "Start developing - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documentation is a"
+  },
+  {
+    "id": "expo-sqlite",
+    "url": "https://docs.expo.dev/versions/latest/sdk/sqlite/",
+    "checkedAt": "2026-12-08T19:21:47.492865+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/versions/latest/sdk/sqlite/",
+    "preview": "SQLite - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documentation is available a"
+  },
+  {
+    "id": "expo-reanimated",
+    "url": "https://docs.expo.dev/versions/latest/sdk/reanimated/",
+    "checkedAt": "2026-12-08T19:21:47.507201+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/versions/latest/sdk/reanimated/",
+    "preview": "react-native-reanimated - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documentati"
+  },
+  {
+    "id": "expo-svg",
+    "url": "https://docs.expo.dev/versions/latest/sdk/svg/",
+    "checkedAt": "2026-12-08T19:21:47.540088+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/versions/latest/sdk/svg/",
+    "preview": "react-native-svg - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documentation is a"
+  },
+  {
+    "id": "expo-router",
+    "url": "https://docs.expo.dev/router/introduction/",
+    "checkedAt": "2026-12-08T19:21:47.634784+00:00",
+    "status": 200,
+    "finalUrl": "https://docs.expo.dev/router/introduction/",
+    "preview": "Introduction to Expo Router - Expo documentation Skip to main content Docs Blog Changelog Star us on GitHub This documen"
+  },
+  {
+    "id": "expo-pricing",
+    "url": "https://expo.dev/pricing",
+    "checkedAt": "2026-12-08T19:21:47.679765+00:00",
+    "status": 200,
+    "finalUrl": "https://expo.dev/pricing",
+    "preview": "Expo Services pricing — Expo Docs Product Solutions Dev tools Expo SDK Expo CLI Expo MCP Expo Go Snack Orbit Services Wo"
+  },
+  {
+    "id": "apple-review",
+    "url": "https://developer.apple.com/app-store/review/guidelines/",
+    "checkedAt": "2026-12-08T19:21:47.696255+00:00",
+    "status": 200,
+    "finalUrl": "https://developer.apple.com/app-store/review/guidelines/",
+    "preview": "App Review Guidelines - Apple Developer View in English Apple Developer Get Started Explore Get Started Overview Learn A"
+  },
+  {
+    "id": "apple-privacy",
+    "url": "https://developer.apple.com/app-store/app-privacy-details/",
+    "checkedAt": "2026-12-08T19:21:47.802621+00:00",
+    "status": 200,
+    "finalUrl": "https://developer.apple.com/app-store/app-privacy-details/",
+    "preview": "App Privacy Details - App Store - Apple Developer View in English Apple Developer Get Started Explore Get Started Overvi"
+  },
+  {
+    "id": "apple-enroll",
+    "url": "https://developer.apple.com/programs/enroll/",
+    "checkedAt": "2026-12-08T19:21:47.866405+00:00",
+    "status": 200,
+    "finalUrl": "https://developer.apple.com/programs/enroll/",
+    "preview": "Become a member - Apple Developer Program - Apple Developer View in English Apple Developer Get Started Explore Get Star"
+  },
+  {
+    "id": "google-pay",
+    "url": "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en",
+    "checkedAt": "2026-12-08T19:21:47.970034+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/9858738?hl=en",
+    "preview": "Payments - Play Console Help Skip to main content Play Console Help Sign in Google Help Help Center Play Console Help Po"
+  },
+  {
+    "id": "google-families",
+    "url": "https://support.google.com/googleplay/android-developer/answer/9893335?hl=en",
+    "checkedAt": "2026-12-08T19:21:47.970532+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/9893335?hl=en",
+    "preview": "Google Play Families Policies - Play Console Help Skip to main content Play Console Help Sign in Google Help Help Center"
+  },
+  {
+    "id": "google-data",
+    "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+    "checkedAt": "2026-12-08T19:21:48.041008+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en",
+    "preview": "Provide information for Google Play's Data safety section - Play Console Help Skip to main content Play Console Help Sig"
+  },
+  {
+    "id": "google-enroll",
+    "url": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+    "checkedAt": "2026-12-08T19:21:48.051863+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=en",
+    "preview": "Get started with Play Console - Play Console Help Skip to main content Play Console Help Sign in Google Help Help Center"
+  },
+  {
+    "id": "google-testing",
+    "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en",
+    "checkedAt": "2026-12-08T19:21:48.115281+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en",
+    "preview": "App testing requirements for new personal developer accounts - Play Console Help Skip to main content Play Console Help "
+  },
+  {
+    "id": "google-links",
+    "url": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en",
+    "checkedAt": "2026-12-08T19:21:48.501980+00:00",
+    "status": 200,
+    "finalUrl": "https://support.google.com/googleplay/android-developer/answer/15582165?hl=en",
+    "preview": "An update regarding Google Play's policies for developers serving users in the US - Play Console Help Skip to main conte"
+  },
+  {
+    "id": "site-home",
+    "url": "https://assured-coral-deer-16.hostingersite.com/",
+    "checkedAt": "2026-12-08T19:21:48.502287+00:00",
+    "status": 200,
+    "finalUrl": "https://assured-coral-deer-16.hostingersite.com/",
+    "preview": "Сергійович знає До вмісту Сергійович знає Головна Усі історії Теми Добірки Збережені Про проєкт Підтримати Головна Усі і"
+  },
+  {
+    "id": "site-health",
+    "url": "https://assured-coral-deer-16.hostingersite.com/api/health",
+    "checkedAt": "2026-12-08T19:21:48.525244+00:00",
+    "status": 200,
+    "finalUrl": "https://assured-coral-deer-16.hostingersite.com/api/health",
+    "preview": "{\"status\":\"ok\",\"articles\":60,\"storage\":\"sqlite\",\"storageId\":\"417dd4111741f58f51c27f6402fa88c3\"}"
+  },
+  {
+    "id": "site-manifest",
+    "url": "https://assured-coral-deer-16.hostingersite.com/api/v1/manifest.json",
+    "checkedAt": "2026-12-08T19:21:48.544740+00:00",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "store-kinnu-ua",
+    "url": "https://itunes.apple.com/search?term=Kinnu&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:48.581350+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Kinnu&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":4,\n \"results\": [\n{\n\"ipadScreenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/"
+  },
+  {
+    "id": "store-kinnu-us",
+    "url": "https://itunes.apple.com/search?term=Kinnu&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:48.654168+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Kinnu&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"ipadScreenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/"
+  },
+  {
+    "id": "store-imprint-ua",
+    "url": "https://itunes.apple.com/search?term=Imprint+Learn+Visually&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:48.863018+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Imprint+Learn+Visually&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":4,\n \"results\": [\n{\"isGameCenterEnabled\":false, \n\"supportedDevices\":[\"iPhone5s-iPhone5s\", \"iPadAir-iP"
+  },
+  {
+    "id": "store-imprint-us",
+    "url": "https://itunes.apple.com/search?term=Imprint+Learn+Visually&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:48.973495+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Imprint+Learn+Visually&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \n\"supportedDevices\":[\"iP"
+  },
+  {
+    "id": "store-nibble-ua",
+    "url": "https://itunes.apple.com/search?term=Nibble+knowledge&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:48.974814+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Nibble+knowledge&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":4,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"advisories\":[\"Infrequent/Mild Sexual Content and Nud"
+  },
+  {
+    "id": "store-nibble-us",
+    "url": "https://itunes.apple.com/search?term=Nibble+knowledge&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.033166+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Nibble+knowledge&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"advisories\":[\"Infrequent/Mild Sexual Content and Nudity\"], \"isGameCenterEnabled\":"
+  },
+  {
+    "id": "store-brilliant-ua",
+    "url": "https://itunes.apple.com/search?term=Brilliant&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.098387+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Brilliant&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a"
+  },
+  {
+    "id": "store-brilliant-us",
+    "url": "https://itunes.apple.com/search?term=Brilliant&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.099158+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Brilliant&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":4,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \n\"supportedDevices\":[\"iP"
+  },
+  {
+    "id": "store-deepstash-ua",
+    "url": "https://itunes.apple.com/search?term=Deepstash&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.201973+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Deepstash&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"features\":[\"iosUniversal\"], \"isGameCenterEnabled\":false, \n\"screenshotUrls\":[\"http"
+  },
+  {
+    "id": "store-deepstash-us",
+    "url": "https://itunes.apple.com/search?term=Deepstash&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.241186+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Deepstash&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67"
+  },
+  {
+    "id": "store-headway-ua",
+    "url": "https://itunes.apple.com/search?term=Headway+book+summaries&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.265763+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Headway+book+summaries&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"ipadScreenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/"
+  },
+  {
+    "id": "store-headway-us",
+    "url": "https://itunes.apple.com/search?term=Headway+book+summaries&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.406773+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Headway+book+summaries&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"isGameCenterEnabled\":false, \n\"advisories\":[\"Infrequent/Mild Mature/Suggestive The"
+  },
+  {
+    "id": "store-duolingo-ua",
+    "url": "https://itunes.apple.com/search?term=Duolingo&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.422578+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Duolingo&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"isGameCenterEnabled\":false, \n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/imag"
+  },
+  {
+    "id": "store-duolingo-us",
+    "url": "https://itunes.apple.com/search?term=Duolingo&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.525705+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Duolingo&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"isGameCenterEnabled\":false, \n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/imag"
+  },
+  {
+    "id": "store-trivia-ua",
+    "url": "https://itunes.apple.com/search?term=Trivia+Crack&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.635571+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Trivia+Crack&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"screenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b"
+  },
+  {
+    "id": "store-trivia-us",
+    "url": "https://itunes.apple.com/search?term=Trivia+Crack&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.654392+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Trivia+Crack&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":4,\n \"results\": [\n{\"artistViewUrl\":\"https://apps.apple.com/us/developer/etermax/id286461525?uo=4\", \n\""
+  },
+  {
+    "id": "store-prometheus-ua",
+    "url": "https://itunes.apple.com/search?term=Prometheus&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.680054+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Prometheus&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/4e/af/62"
+  },
+  {
+    "id": "store-prometheus-us",
+    "url": "https://itunes.apple.com/search?term=Prometheus&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.689354+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Prometheus&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"ipadScreenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource112/"
+  },
+  {
+    "id": "store-mova-ua",
+    "url": "https://itunes.apple.com/search?term=%D0%9C%D0%BE%D0%B2%D0%B0+%D0%94%D0%9D%D0%9A+%D0%BD%D0%B0%D1%86%D1%96%D1%97&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.873059+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=%D0%9C%D0%BE%D0%B2%D0%B0+%D0%94%D0%9D%D0%9A+%D0%BD%D0%B0%D1%86%D1%96%D1%97&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \n\"supportedDevices\":[\"iP"
+  },
+  {
+    "id": "store-mova-us",
+    "url": "https://itunes.apple.com/search?term=%D0%9C%D0%BE%D0%B2%D0%B0+%D0%94%D0%9D%D0%9A+%D0%BD%D0%B0%D1%86%D1%96%D1%97&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.918139+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=%D0%9C%D0%BE%D0%B2%D0%B0+%D0%94%D0%9D%D0%9A+%D0%BD%D0%B0%D1%86%D1%96%D1%97&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\n\"screenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource122/v4/2"
+  },
+  {
+    "id": "store-zno-ua",
+    "url": "https://itunes.apple.com/search?term=%D0%97%D0%9D%D0%9E+%D0%BD%D0%B0+200&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.967863+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=%D0%97%D0%9D%D0%9E+%D0%BD%D0%B0+200&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":3,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"advisories\":[\"Infrequent/Mild Contests\"], \"kind\":\"so"
+  },
+  {
+    "id": "store-zno-us",
+    "url": "https://itunes.apple.com/search?term=%D0%97%D0%9D%D0%9E+%D0%BD%D0%B0+200&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:49.986003+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=%D0%97%D0%9D%D0%9E+%D0%BD%D0%B0+200&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":3,\n \"results\": [\n{\"isGameCenterEnabled\":false, \n\"supportedDevices\":[\"iPhone5s-iPhone5s\", \"iPadAir-iP"
+  },
+  {
+    "id": "store-mentalmind-ua",
+    "url": "https://itunes.apple.com/search?term=Mental+Mind&country=ua&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:50.061246+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Mental+Mind&country=ua&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\n\"screenshotUrls\":[\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bf"
+  },
+  {
+    "id": "store-mentalmind-us",
+    "url": "https://itunes.apple.com/search?term=Mental+Mind&country=us&entity=software&limit=5",
+    "checkedAt": "2026-12-08T19:21:50.157552+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/search?term=Mental+Mind&country=us&entity=software&limit=5",
+    "preview": "\n\n\n{\n \"resultCount\":5,\n \"results\": [\n{\"artistViewUrl\":\"https://apps.apple.com/us/developer/sondermind-lnc/id1780638774?u"
+  },
+  {
+    "id": "page-kinnu",
+    "url": "https://apps.apple.com/ua/app/id1625333066",
+    "checkedAt": "2026-12-08T19:22:34.951574+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/kinnu-general-knowledge/id1625333066",
+    "preview": "‎Kinnu - General Knowledge App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Kinnu - Gene"
+  },
+  {
+    "id": "reviews-kinnu",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1625333066/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:34.952205+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1625333066/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-kinnu",
+    "url": "https://itunes.apple.com/lookup?id=1625333066&country=ua",
+    "checkedAt": "2026-12-08T19:22:34.952571+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1625333066&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\n\"screenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b"
+  },
+  {
+    "id": "page-imprint",
+    "url": "https://apps.apple.com/ua/app/id1482780647",
+    "checkedAt": "2026-12-08T19:22:34.952912+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/imprint-visual-micro-learning/id1482780647",
+    "preview": "‎Imprint: Visual Micro Learning App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Imprint"
+  },
+  {
+    "id": "reviews-imprint",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1482780647/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:34.953555+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1482780647/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-imprint",
+    "url": "https://itunes.apple.com/lookup?id=1482780647&country=ua",
+    "checkedAt": "2026-12-08T19:22:35.161703+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1482780647&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \n\"supportedDevices\":[\"iP"
+  },
+  {
+    "id": "page-nibble",
+    "url": "https://apps.apple.com/ua/app/id6444046612",
+    "checkedAt": "2026-12-08T19:22:35.189184+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/nibble-daily-learning-quiz/id6444046612",
+    "preview": "‎Nibble: Daily Learning & Quiz App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Nibble: "
+  },
+  {
+    "id": "reviews-nibble",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=6444046612/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:35.302049+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=6444046612/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-nibble",
+    "url": "https://itunes.apple.com/lookup?id=6444046612&country=ua",
+    "checkedAt": "2026-12-08T19:22:35.556614+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=6444046612&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[], \"advisories\":[\"Infrequent/Mild Sexual "
+  },
+  {
+    "id": "page-brilliant",
+    "url": "https://apps.apple.com/ua/app/id913335252",
+    "checkedAt": "2026-12-08T19:22:35.646583+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/brilliant-learn-math-coding/id913335252",
+    "preview": "‎Brilliant: Learn Math & Coding App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Brillia"
+  },
+  {
+    "id": "reviews-brilliant",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=913335252/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:35.822450+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=913335252/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-brilliant",
+    "url": "https://itunes.apple.com/lookup?id=913335252&country=ua",
+    "checkedAt": "2026-12-08T19:22:35.857299+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=913335252&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"advisories\":[], \"kind\":\"software\", \n\"screenshotUrls\""
+  },
+  {
+    "id": "page-deepstash",
+    "url": "https://apps.apple.com/ua/app/id1445023295",
+    "checkedAt": "2026-12-08T19:22:35.891541+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/deepstash-smarter-every-day/id1445023295",
+    "preview": "‎Deepstash: Smarter Every Day! App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Deepstas"
+  },
+  {
+    "id": "reviews-deepstash",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1445023295/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:35.961278+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1445023295/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-deepstash",
+    "url": "https://itunes.apple.com/lookup?id=1445023295&country=ua",
+    "checkedAt": "2026-12-08T19:22:36.009242+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1445023295&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"advisories\":[], \n\"supportedDevices\":[\"iPhone5s-iPhon"
+  },
+  {
+    "id": "page-headway",
+    "url": "https://apps.apple.com/ua/app/id1457185832",
+    "checkedAt": "2026-12-08T19:22:36.138645+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/headway-daily-micro-learning/id1457185832",
+    "preview": "‎Headway - Daily Micro Learning App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Headway"
+  },
+  {
+    "id": "reviews-headway",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1457185832/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:36.173269+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1457185832/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-headway",
+    "url": "https://itunes.apple.com/lookup?id=1457185832&country=ua",
+    "checkedAt": "2026-12-08T19:22:36.226919+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1457185832&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \n\"supportedDevices\":[\"iP"
+  },
+  {
+    "id": "page-duolingo",
+    "url": "https://apps.apple.com/ua/app/id570060128",
+    "checkedAt": "2026-12-08T19:22:36.252832+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/duolingo-language-chess/id570060128",
+    "preview": "‎Duolingo: Language & Chess App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Duolingo: L"
+  },
+  {
+    "id": "reviews-duolingo",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=570060128/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:36.315964+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=570060128/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-duolingo",
+    "url": "https://itunes.apple.com/lookup?id=570060128&country=ua",
+    "checkedAt": "2026-12-08T19:22:36.378214+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=570060128&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \"advisories\":[], \"kind\":"
+  },
+  {
+    "id": "page-trivia",
+    "url": "https://apps.apple.com/ua/app/id651510680",
+    "checkedAt": "2026-12-08T19:22:36.509144+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/trivia-crack-brain-quiz-games/id651510680",
+    "preview": "‎Trivia Crack: Brain Quiz Games App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Trivia "
+  },
+  {
+    "id": "reviews-trivia",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=651510680/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:36.608488+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=651510680/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-trivia",
+    "url": "https://itunes.apple.com/lookup?id=651510680&country=ua",
+    "checkedAt": "2026-12-08T19:22:36.640024+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=651510680&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\n\"screenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b"
+  },
+  {
+    "id": "page-prometheus",
+    "url": "https://apps.apple.com/ua/app/id1213523151",
+    "checkedAt": "2026-12-08T19:22:36.795517+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/prometheus-online-courses/id1213523151",
+    "preview": "‎Prometheus - Online Courses App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Prometheus"
+  },
+  {
+    "id": "reviews-prometheus",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1213523151/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:36.827788+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1213523151/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-prometheus",
+    "url": "https://itunes.apple.com/lookup?id=1213523151&country=ua",
+    "checkedAt": "2026-12-08T19:22:36.878738+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1213523151&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"features\":[\"iosUniversal\"], \"isGameCenterEnabled\":false, \"advisories\":[], \"kind\":"
+  },
+  {
+    "id": "page-mova",
+    "url": "https://apps.apple.com/ua/app/id1061415385",
+    "checkedAt": "2026-12-08T19:22:37.012615+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/mova/id1061415385",
+    "preview": "‎Mova App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Mova Правопис, наголос, антисуржи"
+  },
+  {
+    "id": "reviews-mova",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1061415385/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:37.042912+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1061415385/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-mova",
+    "url": "https://itunes.apple.com/lookup?id=1061415385&country=ua",
+    "checkedAt": "2026-12-08T19:22:37.206941+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1061415385&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\n\"artworkUrl100\":\"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/69/af/0"
+  },
+  {
+    "id": "page-proste",
+    "url": "https://apps.apple.com/ua/app/id1533304985",
+    "checkedAt": "2026-12-08T19:22:37.292431+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B5-%D0%B7%D0%BD%D0%BE-%D0%BD%D0%BC%D1%82/id1533304985",
+    "preview": "‎Просте ЗНО/НМТ App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV Просте ЗНО/НМТ Educatio"
+  },
+  {
+    "id": "reviews-proste",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1533304985/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:37.378536+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1533304985/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":{\"author\":{"
+  },
+  {
+    "id": "lookup-proste",
+    "url": "https://itunes.apple.com/lookup?id=1533304985&country=ua",
+    "checkedAt": "2026-12-08T19:22:37.422742+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1533304985&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"artistViewUrl\":\"https://apps.apple.com/ua/developer/pavlo-kharambura/id1533305167"
+  },
+  {
+    "id": "page-dailyart",
+    "url": "https://apps.apple.com/ua/app/id547982045",
+    "checkedAt": "2026-12-08T19:22:37.478125+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/dailyart/id547982045",
+    "preview": "‎DailyArt App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV DailyArt Daily Dose of Art Hi"
+  },
+  {
+    "id": "reviews-dailyart",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=547982045/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:37.571795+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=547982045/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-dailyart",
+    "url": "https://itunes.apple.com/lookup?id=547982045&country=ua",
+    "checkedAt": "2026-12-08T19:22:37.604190+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=547982045&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\"isGameCenterEnabled\":false, \"features\":[\"iosUniversal\"], \"advisories\":[\"Infrequen"
+  },
+  {
+    "id": "page-quizzland",
+    "url": "https://apps.apple.com/ua/app/id1275023828",
+    "checkedAt": "2026-12-08T19:22:37.622360+00:00",
+    "status": 200,
+    "finalUrl": "https://apps.apple.com/ua/app/quizzland-quiz-trivia-game/id1275023828",
+    "preview": "‎QuizzLand. Quiz & Trivia game App - App Store Search Today Games Apps Arcade Platform iPhone iPad Mac Watch TV QuizzLan"
+  },
+  {
+    "id": "reviews-quizzland",
+    "url": "https://itunes.apple.com/us/rss/customerreviews/id=1275023828/sortBy=mostRecent/json",
+    "checkedAt": "2026-12-08T19:22:37.699640+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/us/rss/customerreviews/id=1275023828/sortBy=mostRecent/json",
+    "preview": "{\"feed\":{\"author\":{\"name\":{\"label\":\"iTunes Store\"}, \"uri\":{\"label\":\"http://www.apple.com/itunes/\"}}, \"entry\":[\n{\"author\""
+  },
+  {
+    "id": "lookup-quizzland",
+    "url": "https://itunes.apple.com/lookup?id=1275023828&country=ua",
+    "checkedAt": "2026-12-08T19:22:37.827464+00:00",
+    "status": 200,
+    "finalUrl": "https://itunes.apple.com/lookup?id=1275023828&country=ua",
+    "preview": "\n\n\n{\n \"resultCount\":1,\n \"results\": [\n{\n\"screenshotUrls\":[\n\"https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/61/1"
+  },
+  {
+    "id": "expo-template",
+    "url": "https://registry.npmjs.org/expo-template-default/latest",
+    "checkedAt": "2026-12-08T19:22:37.840144+00:00",
+    "status": 200,
+    "finalUrl": "https://registry.npmjs.org/expo-template-default/latest",
+    "preview": "{\"dist\":{\"shasum\":\"b2b85c60d17067e647456c8778942d4885d8a697\",\"tarball\":\"https://registry.npmjs.org/expo-template-default"
+  },
+  {
+    "id": "react-native",
+    "url": "https://registry.npmjs.org/react-native/latest",
+    "checkedAt": "2026-12-08T19:22:37.865077+00:00",
+    "status": 200,
+    "finalUrl": "https://registry.npmjs.org/react-native/latest",
+    "preview": "{\"bin\":{\"react-native\":\"cli.js\"},\"bugs\":{\"url\":\"https://github.com/react/react-native/issues\"},\"dist\":{\"shasum\":\"8774783"
+  },
+  {
+    "id": "typescript",
+    "url": "https://registry.npmjs.org/typescript/latest",
+    "checkedAt": "2026-12-08T19:22:38.042738+00:00",
+    "status": 200,
+    "finalUrl": "https://registry.npmjs.org/typescript/latest",
+    "preview": "{\"bin\":{\"tsc\":\"bin/tsc\"},\"tag\":\"latest\",\"bugs\":{\"url\":\"https://github.com/microsoft/TypeScript/issues\"},\"dist\":{\"shasum\""
+  },
+  {
+    "id": "expo-bundled",
+    "url": "https://unpkg.com/expo@58.1.1/bundledNativeModules.json",
+    "checkedAt": "2026-12-08T19:22:38.043064+00:00",
+    "status": 200,
+    "finalUrl": "https://unpkg.com/expo@58.1.1/bundledNativeModules.json",
+    "preview": "{\n  \"@expo/dom-webview\": \"~58.0.2\",\n  \"@expo/fingerprint\": \"~0.22.0\",\n  \"@expo/metro-runtime\": \"~58.0.18\",\n  \"@expo/vect"
+  },
+  {
+    "id": "expo-sdk58",
+    "url": "https://expo.dev/changelog/sdk-58",
+    "checkedAt": "2026-12-08T19:22:38.051990+00:00",
+    "status": 200,
+    "finalUrl": "https://expo.dev/changelog/sdk-58",
+    "preview": "Expo SDK 58 Docs Product Solutions Dev tools Expo SDK Expo CLI Expo MCP Expo Go Snack Orbit Services Workflows Build Sub"
+  },
+  {
+    "id": "evidence-learning",
+    "url": "https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html",
+    "checkedAt": "2026-12-08T19:22:38.068094+00:00",
+    "status": 200,
+    "finalUrl": "https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html",
+    "preview": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psy"
+  }
+]

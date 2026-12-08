@@ -1,0 +1,840 @@
+[
+  {
+    "key": "brilliant",
+    "id": 913335252,
+    "title": "Brilliant: Learn Math & Coding",
+    "seller": "Brilliant Worldwide, Inc",
+    "url": "https://apps.apple.com/ua/app/brilliant-learn-math-coding/id913335252?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN"
+    ],
+    "rating": 4.84541,
+    "ratingCount": 621,
+    "version": "10.6.6",
+    "currentVersionReleaseDate": "2026-12-01T21:04:35Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nBrilliant Premium\n149,99 USD\nBrilliant Premium: Fun, challenging problems in math and science by experts\n24,99 USD\nBrilliant Premium\n9,99 USD\nBrilliant Premium\n59,99 USD\nBrilliant Premium with Tutor\n30,00 USD\nBrilliant Premium\n47,99 USD\nBrilliant Premium with Tutor\n239,99 USD\nBrilliant Premium\n47,99 USD\nBrilliant Premium: Fun, challenging problems in math and science by experts\n149,99 USD\nBrilliant Premium\n41,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14876470054",
+        "date": "2026-12-05T13:21:30-07:00",
+        "rating": "1",
+        "title": "Auto renewal",
+        "excerpt": "Expensive app that auto renewals with a 2 day warning. Don’t buy!"
+      },
+      {
+        "id": "14872330529",
+        "date": "2026-12-04T14:07:57-07:00",
+        "rating": "3",
+        "title": "Cool app, but no cert",
+        "excerpt": "Cool interactive app, it’d be perfect if there was a cert - even a screenshot with a cert-like graphic would do! Shame."
+      },
+      {
+        "id": "14864563472",
+        "date": "2026-12-02T18:26:30-07:00",
+        "rating": "5",
+        "title": "Brilliant",
+        "excerpt": "Brilliant is a great app but you can easily forget about it otherwise you learn a lot and it’s quality is amazing."
+      },
+      {
+        "id": "14864525591",
+        "date": "2026-12-02T18:13:34-07:00",
+        "rating": "1",
+        "title": "Update sucks",
+        "excerpt": "I used to use Brilliant to practice math where I need it, which means skipping around but since the update, it makes me unlock certain things before moving forward. Canceling subsc"
+      },
+      {
+        "id": "14863952946",
+        "date": "2026-12-02T14:57:45-07:00",
+        "rating": "5",
+        "title": "Aiden",
+        "excerpt": "Thank you so much"
+      }
+    ]
+  },
+  {
+    "key": "dailyart",
+    "id": 547982045,
+    "title": "DailyArt",
+    "seller": "Zuzanna Stanska",
+    "url": "https://apps.apple.com/ua/app/dailyart/id547982045?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "AR",
+      "CS",
+      "NL",
+      "EN",
+      "FR",
+      "DE",
+      "EL",
+      "HI",
+      "HU",
+      "IT",
+      "JA",
+      "KO",
+      "FA",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SR",
+      "ZH",
+      "ES",
+      "SV",
+      "ZH",
+      "TR",
+      "UK"
+    ],
+    "rating": 4.8806,
+    "ratingCount": 2211,
+    "version": "5.0.47",
+    "currentVersionReleaseDate": "2026-09-24T16:53:45Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nMonthly Premium\n5,99 USD\nAnnual Premium\n34,99 USD\nPatron\n149,99 USD\nTip us 3\n11,99 USD\nTip us 5\n119,99 USD\nTip us 2\n6,99 USD\nTip us 4\n29,99 USD\nTip 1\n1,99 USD\nTip us 4\n29,99 USD\nTip us 3\n11,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14875587230",
+        "date": "2026-12-05T08:50:56-07:00",
+        "rating": "5",
+        "title": "Love it!",
+        "excerpt": "Use it every day and find it insightful and wonderful each time!"
+      },
+      {
+        "id": "14869111111",
+        "date": "2026-12-03T19:50:19-07:00",
+        "rating": "5",
+        "title": "A tiny getaway every day",
+        "excerpt": "Every day this gives me a chance to take a little mental getaway through experiencing art. Sometimes it’s a moment of beauty, passion, or awe. Other times it’s to ponder deeper mor"
+      },
+      {
+        "id": "14866473611",
+        "date": "2026-12-03T05:50:56-07:00",
+        "rating": "4",
+        "title": "slay",
+        "excerpt": "slay"
+      },
+      {
+        "id": "14863924960",
+        "date": "2026-12-02T14:47:58-07:00",
+        "rating": "5",
+        "title": "Pimp Daddy",
+        "excerpt": "Nice"
+      },
+      {
+        "id": "14863789481",
+        "date": "2026-12-02T14:02:12-07:00",
+        "rating": "5",
+        "title": "Tasteful",
+        "excerpt": "A fantastic app got even better. Unjustifying the text is my favorite change in the new version — reading about the artworks is no longer a burden. Whoever made that decision, than"
+      }
+    ]
+  },
+  {
+    "key": "deepstash",
+    "id": 1445023295,
+    "title": "Deepstash: Smarter Every Day!",
+    "seller": "Brainstash Inc",
+    "url": "https://apps.apple.com/ua/app/deepstash-smarter-every-day/id1445023295?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN",
+      "FR",
+      "ES"
+    ],
+    "rating": 4.49648,
+    "ratingCount": 284,
+    "version": "35.0.0",
+    "currentVersionReleaseDate": "2026-12-04T11:56:27Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nPro Yearly Subscription\n34,99 USD\nPro Yearly Subscription\n39,99 USD\nPro Monthly Subscription\n9,99 USD\nPro Yearly Subscription\n14,99 USD\nPro Yearly Subscription\n22,99 USD\nPro Yearly Subscription\n34,99 USD\nPro 3 Months Subscription\n99,99 USD\nPro Yearly Subscription\n39,99 USD\nPro 3 Months Subscription\n29,99 USD\nPro 3 Months Subscription\n12,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14881610655",
+        "date": "2026-12-06T18:45:50-07:00",
+        "rating": "5",
+        "title": "Learning everyday",
+        "excerpt": "It is important to avoid brainrot. Learn take care of the brain like a tender plant. Specially with AI era the ability to think for ourselves will be paramount"
+      },
+      {
+        "id": "14881348978",
+        "date": "2026-12-06T17:09:32-07:00",
+        "rating": "5",
+        "title": "Need more intellectual match ups",
+        "excerpt": "Great for deeper thinkers. Mindless Facebook was getting old"
+      },
+      {
+        "id": "14880978635",
+        "date": "2026-12-06T14:54:13-07:00",
+        "rating": "5",
+        "title": "Great",
+        "excerpt": "Really great"
+      },
+      {
+        "id": "14880296162",
+        "date": "2026-12-06T11:08:12-07:00",
+        "rating": "1",
+        "title": "5 day trial was not worth it",
+        "excerpt": "It’s just books you get on Audible or any other book website gives you a 5 Day trial, and then charges you a whole year"
+      },
+      {
+        "id": "14879801534",
+        "date": "2026-12-06T08:45:29-07:00",
+        "rating": "1",
+        "title": "Awful",
+        "excerpt": "Can not access despite purchase"
+      }
+    ]
+  },
+  {
+    "key": "duolingo",
+    "id": 570060128,
+    "title": "Duolingo: Language & Chess",
+    "seller": "Duolingo, Inc",
+    "url": "https://apps.apple.com/ua/app/duolingo-language-chess/id570060128?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "AR",
+      "BN",
+      "CS",
+      "NL",
+      "EN",
+      "FR",
+      "DE",
+      "EL",
+      "HI",
+      "HU",
+      "ID",
+      "IT",
+      "JA",
+      "KN",
+      "KO",
+      "MR",
+      "PL",
+      "PT",
+      "PA",
+      "RO",
+      "RU",
+      "ZH",
+      "ES",
+      "SV",
+      "TA",
+      "TE",
+      "TH",
+      "ZH",
+      "TR",
+      "UK",
+      "UR",
+      "VI"
+    ],
+    "rating": 4.78777,
+    "ratingCount": 274295,
+    "version": "7.151.0",
+    "currentVersionReleaseDate": "2026-12-07T17:00:41Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nSuper Duolingo\n39,99 USD\nSuper Duolingo\n59,99 USD\nSuper Duolingo\n47,99 USD\nSuper Duolingo\n59,99 USD\nSuper Duolingo\n59,99 USD\nSuper Duolingo\n39,99 USD\nSuper Duolingo\n79,99 USD\nSuper Duolingo\n39,99 USD\nSuper Duolingo\n47,99 USD\nSuper Duolingo\n39,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14882105831",
+        "date": "2026-12-06T22:15:53-07:00",
+        "rating": "5",
+        "title": "Let me do Japanese",
+        "excerpt": "Ryōiki Tenkai fukuma mizushi"
+      },
+      {
+        "id": "14882085127",
+        "date": "2026-12-06T22:06:19-07:00",
+        "rating": "4",
+        "title": "Good but too much ads",
+        "excerpt": "Too much ads"
+      },
+      {
+        "id": "14882072005",
+        "date": "2026-12-06T22:00:17-07:00",
+        "rating": "5",
+        "title": "Good",
+        "excerpt": "Is make learning \n\nLearning Japanese is going well with this app"
+      },
+      {
+        "id": "14882049910",
+        "date": "2026-12-06T21:49:59-07:00",
+        "rating": "5",
+        "title": "Opinion",
+        "excerpt": "I love Duolingo because is training every day and plus is free. I learned and practiced  from almost 3 years ago."
+      },
+      {
+        "id": "14882033788",
+        "date": "2026-12-06T21:42:29-07:00",
+        "rating": "1",
+        "title": "👎",
+        "excerpt": "Energy instead of hearts\n\nI do one lesson and I have to watch an ad and claim a bunch of random things-I’m just trying to learn the language 😭\n\nDon’t need random ah puzzles just le"
+      }
+    ]
+  },
+  {
+    "key": "headway",
+    "id": 1457185832,
+    "title": "Headway - Daily Micro Learning",
+    "seller": "GTHW App Limited",
+    "url": "https://apps.apple.com/ua/app/headway-daily-micro-learning/id1457185832?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "CS",
+      "EN",
+      "FR",
+      "DE",
+      "HU",
+      "IT",
+      "JA",
+      "PL",
+      "PT",
+      "RO",
+      "ES"
+    ],
+    "rating": 4.60012,
+    "ratingCount": 1623,
+    "version": "411.1",
+    "currentVersionReleaseDate": "2026-12-05T18:51:19Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nHeadway Premium\n89,99 USD\nFree month trial\n89,99 USD\nHeadway premium\n59,99 USD\nHeadway premium\n12,99 USD\nHeadway premium\n29,99 USD\nFree trial with Headway\n4,99 USD\nHeadway premium\n49,99 USD\nHeadway premium\n22,99 USD\nHeadway premium\n29,99 USD\nFree week trial\n6,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14879713876",
+        "date": "2026-12-06T08:20:58-07:00",
+        "rating": "5",
+        "title": "Estoicos",
+        "excerpt": "Filosofía"
+      },
+      {
+        "id": "14862990447",
+        "date": "2026-12-02T09:46:27-07:00",
+        "rating": "5",
+        "title": "Life Saver",
+        "excerpt": "The Title and Review Say it all!"
+      },
+      {
+        "id": "14862312132",
+        "date": "2026-12-02T06:35:38-07:00",
+        "rating": "1",
+        "title": "Free trial shouldn’t come with surprise charge",
+        "excerpt": "I signed up for Headway’s free trial expecting to pay $7.99 a month if I decided to keep it. During signup, I tapped one button and was immediately charged $24.99 for an add-on. If"
+      },
+      {
+        "id": "14858829013",
+        "date": "2026-12-01T09:50:21-07:00",
+        "rating": "5",
+        "title": "Best micro learning tool",
+        "excerpt": "Awesome tool to learn about so many things"
+      },
+      {
+        "id": "14857470032",
+        "date": "2026-12-01T03:22:45-07:00",
+        "rating": "4",
+        "title": "Perfecto",
+        "excerpt": "Recomendable"
+      }
+    ]
+  },
+  {
+    "key": "imprint",
+    "id": 1482780647,
+    "title": "Imprint: Visual Micro Learning",
+    "seller": "Polywise, Inc.",
+    "url": "https://apps.apple.com/ua/app/imprint-visual-micro-learning/id1482780647?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN"
+    ],
+    "rating": 4.625,
+    "ratingCount": 72,
+    "version": "6.0.13",
+    "currentVersionReleaseDate": "2026-12-08T03:01:54Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nYearly Subscription\n99,99 USD\nYearly Subscription\n99,99 USD\nMonthly Subscription\n15,99 USD\nYearly Subscription\n89,99 USD\nYearly Subscription (Discount)\n99,99 USD\nYearly Subscription\n99,99 USD\nMonthly Subscription\n15,99 USD\nYearly Subscription\n99,99 USD\nImprint premium\n34,99 USD\nImprint premium\n22,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14882009710",
+        "date": "2026-12-06T21:31:30-07:00",
+        "rating": "1",
+        "title": "TOO BRIGHT",
+        "excerpt": "Can’t use the app at night, they do not have a dark mode feature. Prepare to be blinded while using this app at nighttime."
+      },
+      {
+        "id": "14881285605",
+        "date": "2026-12-06T16:46:25-07:00",
+        "rating": "5",
+        "title": "Favorite Learning App of 2026!",
+        "excerpt": "Very engaging and interactive contents, which are well cited. I hope more and more people will move away from social media comparisons and consider this App instead. Not intended t"
+      },
+      {
+        "id": "14880807006",
+        "date": "2026-12-06T13:53:04-07:00",
+        "rating": "5",
+        "title": "Locked in🙌🏼",
+        "excerpt": "Love the app, very attractive. Easy learning. Clear example of taking baby steps. After 5 min you just want to keep using it !😩♾️"
+      },
+      {
+        "id": "14877519587",
+        "date": "2026-12-05T19:35:11-07:00",
+        "rating": "5",
+        "title": "Great App",
+        "excerpt": "Just started using Imprint today and I’m really loving it. It’s super cool how you get to pick what you want to learn about without feeling like everything’s getting thrown at you "
+      },
+      {
+        "id": "14877197635",
+        "date": "2026-12-05T17:40:56-07:00",
+        "rating": "1",
+        "title": "Not actually free",
+        "excerpt": "You need a subscription to do anything. Waste of time."
+      }
+    ]
+  },
+  {
+    "key": "kinnu",
+    "id": 1625333066,
+    "title": "Kinnu - General Knowledge",
+    "seller": "Kinnu Limited",
+    "url": "https://apps.apple.com/ua/app/kinnu-general-knowledge/id1625333066?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN"
+    ],
+    "rating": 5,
+    "ratingCount": 5,
+    "version": "10.66.1",
+    "currentVersionReleaseDate": "2026-09-02T19:50:11Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nMonthly\n1,99 USD\nKinnu Certificate\n22,99 USD\nKinnu Certificate\n17,99 USD\nKinnu Certificate\n9,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14867793782",
+        "date": "2026-12-03T12:04:31-07:00",
+        "rating": "1",
+        "title": "Poor AI Image Generation",
+        "excerpt": "Very first lesson regarding the Big Bang and atoms had a flow of how the first elements were made. Particles, to hydrogen, to helium. The helium nucleus (2 protons and 2 neutrons) "
+      },
+      {
+        "id": "14846138498",
+        "date": "2026-11-28T09:52:06-07:00",
+        "rating": "5",
+        "title": "Beautiful and thoughtful design",
+        "excerpt": "I hope they keep adding knowledge to it and I appreciate that it is donor based and not a forced subscription"
+      },
+      {
+        "id": "14838969001",
+        "date": "2026-11-26T17:31:19-07:00",
+        "rating": "4",
+        "title": "Ngl, goated app",
+        "excerpt": "I came to the realization that i needed to stay off of social media because I found myself just on it way too much and i could be doing something else in the mean time. I went on r"
+      },
+      {
+        "id": "14802417854",
+        "date": "2026-11-17T13:24:01-07:00",
+        "rating": "5",
+        "title": "Fantastic app",
+        "excerpt": "Great app to replace doom scrolling!"
+      },
+      {
+        "id": "14801330512",
+        "date": "2026-11-17T04:37:27-07:00",
+        "rating": "5",
+        "title": "Psychology yearning-egar",
+        "excerpt": "I’ve been wanting to learn a bit of psychology ( hints I’m going to collage for it soon ) but this app is hell coo, and it’s like a little preview of what I’m going to be studying,"
+      }
+    ]
+  },
+  {
+    "key": "mova",
+    "id": 1061415385,
+    "title": "Mova",
+    "seller": "Oleksandr Klymenko",
+    "url": "https://apps.apple.com/ua/app/mova/id1061415385?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN"
+    ],
+    "rating": 4.37563,
+    "ratingCount": 1379,
+    "version": "2.0.4",
+    "currentVersionReleaseDate": "2026-12-08T06:33:32Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nМова Плюс для сім’ї\n34,99 USD\nМова Плюс на місяць\n2,99 USD\nМова Плюс на рік\n28,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 34,
+    "reviewSample": [
+      {
+        "id": "8826742172",
+        "date": "2022-06-30T11:08:56-07:00",
+        "rating": "5",
+        "title": "Great app but there is a login issue",
+        "excerpt": "Couldn’t login with my email and password. Even tried to reset/renew password a few times - still at no avail. Otherwise, amazing useful application! Thank you!"
+      },
+      {
+        "id": "8684800482",
+        "date": "2022-05-18T16:24:44-07:00",
+        "rating": "5",
+        "title": "Дякую!",
+        "excerpt": "Чудовий додаток. Але чомусь не можу залогінитися до Вправ. На сайті все працює, а в додатку «невірний пароль». Вже кілька разів його скидувала, але не допомагає."
+      },
+      {
+        "id": "6729767294",
+        "date": "2020-12-08T00:07:32-07:00",
+        "rating": "2",
+        "title": "Розробникам",
+        "excerpt": "Проблеми зі входом, не можу авторизуватись через сервіси Google. Помилка 403, немає можливості вийти з меню репорту про помилку."
+      },
+      {
+        "id": "4670874194",
+        "date": "2019-08-25T02:40:03-07:00",
+        "rating": "1",
+        "title": "Де оновлення? Де картинки?",
+        "excerpt": "Програма давно не оновлювалася, деякі картинки вже зникли. Створюєте не дуже гарний імідж пропаганді української культури"
+      },
+      {
+        "id": "3942704430",
+        "date": "2019-03-29T11:18:17-07:00",
+        "rating": "5",
+        "title": "Вау!",
+        "excerpt": "Неймовірно корисний апп та круті чуваки, що його створили."
+      }
+    ]
+  },
+  {
+    "key": "nibble",
+    "id": 6444046612,
+    "title": "Nibble: Daily Learning & Quiz",
+    "seller": "Kremital Limited",
+    "url": "https://apps.apple.com/ua/app/nibble-daily-learning-quiz/id6444046612?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN",
+      "FR",
+      "DE",
+      "IT",
+      "PL",
+      "PT",
+      "ES"
+    ],
+    "rating": 4.74064,
+    "ratingCount": 401,
+    "version": "12.0.0",
+    "currentVersionReleaseDate": "2026-11-04T19:52:35Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nAnnual Subscription\n99,99 USD\nAnnual Subscription\n69,99 USD\nMonthly Subscription\n23,99 USD\nAnnual Subscription\n22,99 USD\nAnnual Subscription\n34,99 USD\n3-Month Subscription\n47,99 USD\nAnnual Subscription\n69,99 USD\nAnnual Subscription\n71,99 USD\nAnnual Subscription\n14,99 USD\n20+ Visualized Bestsellers\n22,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14879571105",
+        "date": "2026-12-06T07:41:34-07:00",
+        "rating": "5",
+        "title": "Very Responsive Customer Service Team",
+        "excerpt": "Diligent in responding to my request"
+      },
+      {
+        "id": "14876901996",
+        "date": "2026-12-05T15:57:49-07:00",
+        "rating": "5",
+        "title": "Great little way to keep brain working",
+        "excerpt": "I enjoy this app. The functionality is set up nicely. I did pay for a year subscription. I’ve learned nice little nuggets and relearned some things I’d forgotten lol. I think I pai"
+      },
+      {
+        "id": "14873361205",
+        "date": "2026-12-04T20:16:26-07:00",
+        "rating": "5",
+        "title": "Memory game",
+        "excerpt": "Great memory game!! Covers a range of subjects."
+      },
+      {
+        "id": "14859385863",
+        "date": "2026-12-01T12:47:17-07:00",
+        "rating": "1",
+        "title": "Makes cancelling very difficult",
+        "excerpt": "I have tried to cancel over and over. They’re still drawing money from my account."
+      },
+      {
+        "id": "14851039608",
+        "date": "2026-11-29T13:18:06-07:00",
+        "rating": "1",
+        "title": "Do not download this app.",
+        "excerpt": "This app will charge you over and over again after you have canceled. You can try, but they will continue to take money out of your account, even if you have canceled.  You can ema"
+      }
+    ]
+  },
+  {
+    "key": "prometheus",
+    "id": 1213523151,
+    "title": "Prometheus - Online Courses",
+    "seller": "Prometheus NGO",
+    "url": "https://apps.apple.com/ua/app/prometheus-online-courses/id1213523151?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN",
+      "UK"
+    ],
+    "rating": 3.38994,
+    "ratingCount": 318,
+    "version": "4.2.1",
+    "currentVersionReleaseDate": "2026-05-07T18:55:36Z",
+    "iapListExcerpt": "No IAP list observed",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 6,
+    "reviewSample": [
+      {
+        "id": "7391409401",
+        "date": "2021-05-26T10:45:32-07:00",
+        "rating": "4",
+        "title": ".",
+        "excerpt": "Хорошее у вас приложение, но встроенный видеоплеер ужасный, пользуюсь веб-версией сайта, так удобнее."
+      },
+      {
+        "id": "7360045443",
+        "date": "2021-05-19T02:57:09-07:00",
+        "rating": "5",
+        "title": "Нова версія зручна і швидка",
+        "excerpt": "Нова версія зручна і швидка"
+      },
+      {
+        "id": "7194381388",
+        "date": "2021-04-07T07:15:31-07:00",
+        "rating": "5",
+        "title": "Саморозвиток?",
+        "excerpt": "Чудова програма . Розробники та партнери молодці. Багато потрібних знань у вільному доступі"
+      },
+      {
+        "id": "7132694054",
+        "date": "2021-03-22T12:32:32-07:00",
+        "rating": "3",
+        "title": "На Ipad OS 14 не працює",
+        "excerpt": "Додаток зависає при натисканні на будь-який з курсів, які я наразі проходжу."
+      },
+      {
+        "id": "2460213277",
+        "date": "2018-04-23T18:53:06-07:00",
+        "rating": "5",
+        "title": "Good app!",
+        "excerpt": "Хорошее приложение, было бы отлично ещё добавить функцию скачки в офлайн уроков, это очень удобно. А вообще спасибо, делаете хорошее дело!"
+      }
+    ]
+  },
+  {
+    "key": "proste",
+    "id": 1533304985,
+    "title": "Просте ЗНО/НМТ",
+    "seller": "Pavlo Kharambura",
+    "url": "https://apps.apple.com/ua/app/%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B5-%D0%B7%D0%BD%D0%BE-%D0%BD%D0%BC%D1%82/id1533304985?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "EN"
+    ],
+    "rating": 4.79826,
+    "ratingCount": 3237,
+    "version": "6.0.0",
+    "currentVersionReleaseDate": "2026-11-08T11:38:38Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nМісячна підписка\n8,99 USD\nМісячна\n8,99 USD\nРічна зі знижкою\n49,99 USD\nРічна\n69,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 0,
+    "reviewSample": []
+  },
+  {
+    "key": "quizzland",
+    "id": 1275023828,
+    "title": "QuizzLand. Quiz & Trivia game",
+    "seller": "MNO GO APPS LTD",
+    "url": "https://apps.apple.com/ua/app/quizzland-quiz-trivia-game/id1275023828?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "AF",
+      "AR",
+      "AZ",
+      "BS",
+      "BG",
+      "CA",
+      "HR",
+      "CS",
+      "DA",
+      "NL",
+      "EN",
+      "FI",
+      "FR",
+      "DE",
+      "EL",
+      "HE",
+      "HU",
+      "ID",
+      "IT",
+      "JA",
+      "KO",
+      "MS",
+      "NN",
+      "PL",
+      "PT",
+      "RO",
+      "RU",
+      "SR",
+      "ZH",
+      "SK",
+      "ES",
+      "SV",
+      "ZH",
+      "TR",
+      "UK",
+      "VI"
+    ],
+    "rating": 4.76966,
+    "ratingCount": 21456,
+    "version": "3.18.008",
+    "currentVersionReleaseDate": "2026-11-08T23:16:04Z",
+    "iapListExcerpt": "In-App Purchases\nYes\nNo ads\n1,59 USD\nNo ads\n2,99 USD\nNo ads\n1,29 USD\nBattle Attempts - 5\n0,99 USD\nInfinite lives - 3 hours\n1,99 USD\nInfinite lives - 24 hours\n1,49 USD\n5 x \"Duel attempts\"\n0,69 USD\nNo Ads\n1,49 USD\nScore Booster x3 - 1 day\n2,59 USD\nNo ads\n1,29 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14826445994",
+        "date": "2026-11-23T15:44:43-07:00",
+        "rating": "5",
+        "title": "Makes one think",
+        "excerpt": "The questions seem easy but they do seem to make one think twice!"
+      },
+      {
+        "id": "14812099914",
+        "date": "2026-11-20T03:13:03-07:00",
+        "rating": "5",
+        "title": "Bouncehouserentalsinc",
+        "excerpt": "Instagram"
+      },
+      {
+        "id": "14804276904",
+        "date": "2026-11-18T02:28:18-07:00",
+        "rating": "4",
+        "title": "Исправляйтесь )",
+        "excerpt": "Уважаемые разработчики, пожалуйста, уберите с игры навсегда «таймаут» в виде билетиков, для чего это вообще было добавлено? \nЯ захожу в игру, чтобы испытать соревновательный интере"
+      },
+      {
+        "id": "14795479870",
+        "date": "2026-11-15T14:59:42-07:00",
+        "rating": "5",
+        "title": "Great Game!",
+        "excerpt": "QuizzLand is a lot of fun with friendly, challenging duals!"
+      },
+      {
+        "id": "14791080254",
+        "date": "2026-11-14T13:31:52-07:00",
+        "rating": "4",
+        "title": "Game",
+        "excerpt": "Love this gameeee"
+      }
+    ]
+  },
+  {
+    "key": "trivia",
+    "id": 651510680,
+    "title": "Trivia Crack: Brain Quiz Games",
+    "seller": "Etermax",
+    "url": "https://apps.apple.com/ua/app/trivia-crack-brain-quiz-games/id651510680?uo=4",
+    "storefront": "UA",
+    "checkedDate": "2026-12-08",
+    "price": 0.0,
+    "currency": "USD",
+    "languages": [
+      "CA",
+      "DA",
+      "NL",
+      "EN",
+      "FI",
+      "FR",
+      "DE",
+      "IT",
+      "NB",
+      "PT",
+      "RU",
+      "ES",
+      "TR"
+    ],
+    "rating": 4.45,
+    "ratingCount": 280,
+    "version": "3.398.4",
+    "currentVersionReleaseDate": "2026-12-03T22:52:35Z",
+    "iapListExcerpt": "In-App Purchases\nYes\n12000 coins pack\n11,99 USD\n5500 coins pack\n5,99 USD\nTrivia Crack Prime Silver\n9,99 USD\nTrivia Crack Prime Subscription\n5,99 USD\nTrivia Crack 300 Credits Pack\n3,99 USD\nTrivia Right Answer Pack x8\n5,99 USD\nTrivia Crack Right Answer x3\n1,99 USD\nPack No Ads x 365 days\n6,99 USD\n1000 coins pack\n0,99 USD\nTrivia Crack No Ads - 7 days\n1,99 USD\n",
+    "reviewsStorefront": "US",
+    "reviewsReturned": 50,
+    "reviewSample": [
+      {
+        "id": "14881736577",
+        "date": "2026-12-06T19:34:36-07:00",
+        "rating": "1",
+        "title": "Ads",
+        "excerpt": "There could not be more ads for this game if you get a question wrong and you say no, I don’t wanna watch an ad to get a second chance it will still give you an ad."
+      },
+      {
+        "id": "14881444400",
+        "date": "2026-12-06T17:44:18-07:00",
+        "rating": "1",
+        "title": "TO MANY ADS",
+        "excerpt": "WAY too many ads!!!! Deleting game immediately"
+      },
+      {
+        "id": "14880419925",
+        "date": "2026-12-06T11:45:51-07:00",
+        "rating": "4",
+        "title": "Stupid dice roll",
+        "excerpt": "Only  4 star because it gave me FIVE (5) 1’s on the lucky board dice for absolutely no reason and it lowkey just made me mad because why would it do that ??"
+      },
+      {
+        "id": "14873440634",
+        "date": "2026-12-04T20:48:35-07:00",
+        "rating": "1",
+        "title": "Unenjoyable",
+        "excerpt": "You cannot even play this game without 500 ads showing up. Don’t recommend at all."
+      },
+      {
+        "id": "14872768776",
+        "date": "2026-12-04T16:43:20-07:00",
+        "rating": "5",
+        "title": "Fun",
+        "excerpt": "Fun, but too many ads"
+      }
+    ]
+  }
+]

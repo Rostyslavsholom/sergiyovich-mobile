@@ -1,0 +1,17 @@
+{
+  "checkedDate": "2026-12-08",
+  "renderer": "Chromium headless via Playwright",
+  "viewport": {
+    "width": 1280,
+    "height": 1540
+  },
+  "outputSize": {
+    "width": 1280,
+    "height": 1771
+  },
+  "staticScreens": 6,
+  "imageElementsLoaded": 5,
+  "contentOverlapsWithTabsOrPhoneBottom": 0,
+  "manualVisualReview": true,
+  "scope": "Static concept sheet only; not native mobile app testing"
+}
