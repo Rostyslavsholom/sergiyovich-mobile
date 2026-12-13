@@ -1,3 +1,9 @@
+import { reduceActivity, type ActivityAction } from "../domain/activities.ts";
+import {
+  applyReview,
+  seedLessonReview,
+  selectReview,
+} from "../domain/review.ts";
 import { lessonById } from "../data/lessons.ts";
 import {
   completeLesson,
@@ -14,15 +20,11 @@ export type Action =
   | { type: "onboard"; interests: string[] }
   | { type: "theme"; theme: Progress["theme"] }
   | { type: "save" | "read"; id: string }
-  | { type: "start"; ids: string[]; kind: Session["kind"] }
+  | { type: "start"; ids: string[]; kind: Exclude<Session["kind"], "review"> }
+  | { type: "start_review" }
   | { type: "questions" }
   | { type: "guide"; enabled: boolean }
-  | { type: "experiment" }
-  | {
-      type: "experiment_change";
-      depth: number;
-      prediction: "red" | "blue" | "equal" | null;
-    }
+  | ActivityAction
   | { type: "answer"; answer: Answer }
   | { type: "next" }
   | { type: "reset" };
@@ -47,6 +49,23 @@ export function reducer(state: Progress, action: Action): Progress {
       };
     case "read":
       return { ...state, read: [...new Set([...state.read, action.id])] };
+    case "start_review": {
+      if (state.session && state.session.phase !== "done") return state;
+      const selected = selectReview(state);
+      if (!selected.length) return state;
+      const lessonIds = selected.map((r) => r.lessonId);
+      return {
+        ...state,
+        session: {
+          ...makeSession(lessonIds, "review"),
+          reviewQuestionIds: selected.map((r) => r.questionId),
+          reviewVersions: Object.fromEntries(
+            selected.map((r) => [r.questionId, r.assessmentVersion]),
+          ),
+          reviewXp: 0,
+        },
+      };
+    }
     case "start": {
       // Starting another activity must never silently replace a resumable session.
       if (state.session && state.session.phase !== "done") return state;
@@ -60,53 +79,39 @@ export function reducer(state: Progress, action: Action): Progress {
   if (!session) return state;
   const lesson = lessonById(session.lessonIds[session.lessonIndex]);
   if (!lesson) return state;
-  const questions = questionsFor(lesson, session.kind);
+  const questions = questionsFor(
+    lesson,
+    session.kind,
+    session.reviewQuestionIds,
+  );
   const question = questions[session.questionIndex];
-  if (
-    action.type === "experiment" &&
-    session.phase === "lesson" &&
-    lesson.id === "lesson-ocean-blue"
-  )
-    return {
-      ...state,
-      session: {
-        ...session,
-        phase: "experiment",
-        experiment: session.experiment || { depth: 0, prediction: null },
-      },
-    };
-  if (
-    action.type === "experiment_change" &&
-    session.phase === "experiment" &&
-    lesson.id === "lesson-ocean-blue" &&
-    Number.isInteger(action.depth) &&
-    action.depth >= 0 &&
-    action.depth <= 3 &&
-    ["red", "blue", "equal", null].includes(action.prediction)
-  )
-    return {
-      ...state,
-      session: {
-        ...session,
-        experiment: { depth: action.depth, prediction: action.prediction },
-      },
-    };
+  const activitySession = reduceActivity(session, action as ActivityAction);
+  if (activitySession !== session)
+    return { ...state, session: activitySession };
   if (
     action.type === "questions" &&
     (session.phase === "lesson" || session.phase === "experiment")
   )
     return { ...state, session: { ...session, phase: "question" } };
   if (action.type === "answer" && session.phase === "question" && question) {
+    const correct = evaluate(question, action.answer);
+    const reviewed =
+      session.kind === "review"
+        ? applyReview(state, lesson, question, correct, localDay())
+        : { progress: state, xp: 0 };
     return {
-      ...state,
+      ...reviewed.progress,
       session: {
         ...session,
+        ...(session.kind === "review"
+          ? { reviewXp: (session.reviewXp || 0) + reviewed.xp }
+          : {}),
         phase: "feedback",
         answers: {
           ...session.answers,
           [question.id]: {
             answer: action.answer,
-            correct: evaluate(question, action.answer),
+            correct,
           },
         },
       },
@@ -123,10 +128,13 @@ export function reducer(state: Progress, action: Action): Progress {
             questionIndex: session.questionIndex + 1,
           },
         };
-      const next =
-        session.kind === "practice" || session.kind === "game"
-          ? state
-          : completeLesson(state, lesson.id, localDay());
+      const next = ["practice", "game", "review"].includes(session.kind)
+        ? state
+        : seedLessonReview(
+            completeLesson(state, lesson.id, localDay()),
+            lesson,
+            localDay(),
+          );
       return {
         ...next,
         session: {
@@ -135,7 +143,8 @@ export function reducer(state: Progress, action: Action): Progress {
           awardedLessonIds:
             !state.completed[lesson.id] &&
             session.kind !== "practice" &&
-            session.kind !== "game"
+            session.kind !== "game" &&
+            session.kind !== "review"
               ? [...session.awardedLessonIds, lesson.id]
               : session.awardedLessonIds,
         },
@@ -147,13 +156,14 @@ export function reducer(state: Progress, action: Action): Progress {
           ...state,
           session: {
             ...session,
-            phase:
-              session.kind === "game" || session.kind === "practice"
-                ? "question"
-                : "lesson",
+            phase: ["game", "practice", "review"].includes(session.kind)
+              ? "question"
+              : "lesson",
             lessonIndex: session.lessonIndex + 1,
             questionIndex: 0,
             experiment: undefined,
+            fuelExperiment: undefined,
+            attentionExperiment: undefined,
           },
         };
       const next =

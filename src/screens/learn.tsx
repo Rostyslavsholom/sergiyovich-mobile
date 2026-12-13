@@ -5,7 +5,8 @@ import Svg, { Line, Rect, Text as SvgText } from "react-native-svg";
 import { lessonById } from "../data/lessons";
 import { parseNumber, questionsFor } from "../domain/engine";
 import { Companion } from "../ui/atlas";
-import { WaterExperiment } from "./experiment";
+import { LearningLab } from "./labs";
+import { hasActivity } from "../domain/activities";
 import type { Answer, Question } from "../domain/model";
 import { useStore } from "../state/store";
 import {
@@ -230,16 +231,22 @@ export function LearnScreen() {
         <Button title="На головну" onPress={() => router.replace("/")} />
       </Screen>
     );
-  const questions = questionsFor(lesson, session.kind);
+  const questions = questionsFor(
+    lesson,
+    session.kind,
+    session.reviewQuestionIds,
+  );
   const question = questions[session.questionIndex];
   const feedback = question ? session.answers[question.id] : undefined;
-  const practice = session.kind === "practice" || session.kind === "game";
+  const review = session.kind === "review";
+  const practice = ["practice", "game", "review"].includes(session.kind);
   const last = session.lessonIndex === session.lessonIds.length - 1;
   const answers = Object.values(session.answers);
   const submitted = answers.filter((x) => x.correct !== null);
   const right = submitted.filter((x) => x.correct).length;
-  const label =
-    session.kind === "game"
+  const label = review
+    ? "Пригадування за розкладом"
+    : session.kind === "game"
       ? "Правда чи міф"
       : session.kind === "practice"
         ? "Тренування"
@@ -308,7 +315,7 @@ export function LearnScreen() {
             <T>{lesson.takeaway}</T>
           </Card>
           <SourceLink url={lesson.source} />
-          {lesson.cover === "ocean" && (
+          {hasActivity(lesson.id) && (
             <Button
               title="Спробувати самому"
               icon="spark"
@@ -316,7 +323,7 @@ export function LearnScreen() {
             />
           )}
           <Button
-            variant={lesson.cover === "ocean" ? "secondary" : "primary"}
+            variant={hasActivity(lesson.id) ? "secondary" : "primary"}
             title="Перевірити себе"
             icon="arrow"
             onPress={() => dispatch({ type: "questions" })}
@@ -324,7 +331,7 @@ export function LearnScreen() {
           <DemoNote />
         </>
       )}
-      {session.phase === "experiment" && <WaterExperiment />}
+      {session.phase === "experiment" && <LearningLab lessonId={lesson.id} />}
       {session.phase === "question" && question && (
         <>
           <T variant="eyebrow">Поміркуймо разом</T>
@@ -400,22 +407,30 @@ export function LearnScreen() {
             <Icon name="spark" size={75} color={c.gold} />
             <T variant="eyebrow">Ще одне маленьке відкриття</T>
             <T variant="title" style={{ textAlign: "center" }}>
-              {practice ? "Тренування завершено" : "Ця історія — вже твоя."}
+              {review
+                ? "Ще раз пригадали."
+                : practice
+                  ? "Тренування завершено"
+                  : "Ця історія — вже твоя."}
             </T>
             <T style={{ textAlign: "center" }}>{lesson.takeaway}</T>
           </View>
           <Card>
             <T variant="heading">
-              {practice
-                ? "Без оцінок і поспіху"
-                : session.awardedLessonIds.includes(lesson.id)
-                  ? "+20 XP за перше проходження"
-                  : "Урок уже є у твоїх знаннях"}
+              {review
+                ? `У цій сесії +${session.reviewXp || 0} XP`
+                : practice
+                  ? "Без оцінок і поспіху"
+                  : session.awardedLessonIds.includes(lesson.id)
+                    ? "+20 XP за перше проходження"
+                    : "Урок уже є у твоїх знаннях"}
             </T>
             <T variant="small">
-              {practice
-                ? "У тренувальному режимі XP не нараховується."
-                : "Повторне проходження цього уроку не додає XP знову."}
+              {review
+                ? "Підтверджені відповіді враховано в розкладі. За «поки не знаю» XP не нараховується; повернемося завтра."
+                : practice
+                  ? "У тренувальному режимі XP не нараховується."
+                  : "Повторне проходження цього уроку не додає XP знову."}
             </T>
           </Card>
           <Button
@@ -450,6 +465,12 @@ export function LearnScreen() {
               Пропущено: {answers.filter((x) => x.correct === null).length}.
               Помилки не зменшують твій прогрес.
             </T>
+            {review && (
+              <T>
+                За пригадування: +{session.reviewXp || 0} XP. Наступні дати — у
+                розділі «Знання».
+              </T>
+            )}
             {session.kind === "daily" && (
               <T style={{ color: c.accent }}>
                 Бонус добірки: 10 XP · один раз за день

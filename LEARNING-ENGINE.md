@@ -1,5 +1,7 @@
 # Навчальний рушій
 
+**Реалізація 2026-12-13:** [навчальний цикл](docs/learning-cycle/README.md) містить локальне due review (1/3/7/14/30), до 5 питань, 5 XP за non-skip / до 25 на день, окрему дострокову практику, guards і міграцію v1. Це реалізація для fixture-контенту; повний release pinning/SQL ledger/content sync ще не виконані. Нижче — загальна специфікація з ширшим плановим обсягом.
+
 Специфікація Sprint 0. Алгоритми та XP — запропоновані правила, не доведена ефективність і не реалізований код. Загальна підстава practice testing/distributed practice — [джерело learning techniques](https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html); конкретні інтервали потребують pilot.
 
 ## Щоденна сесія

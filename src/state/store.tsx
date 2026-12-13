@@ -56,7 +56,11 @@ export function StoreProvider({ children }: { children: React.ReactNode }) {
         if (value.session) {
           const session = value.session;
           const current = lessonById(session.lessonIds[session.lessonIndex])!;
-          const questions = questionsFor(current, session.kind);
+          const questions = questionsFor(
+            current,
+            session.kind,
+            session.reviewQuestionIds,
+          );
           if (
             session.questionIndex >= questions.length ||
             (session.phase === "feedback" &&

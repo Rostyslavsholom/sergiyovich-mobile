@@ -1,3 +1,6 @@
+import { activeReviews, dueReviews } from "../domain/review";
+import { displayDay } from "../domain/calendar";
+import { useLocalDay } from "../ui/useLocalDay";
 import React, { useState } from "react";
 import { Pressable, View } from "react-native";
 import { router } from "expo-router";
@@ -21,6 +24,7 @@ import {
   Screen,
   T,
   useTheme,
+  questionCount,
 } from "../ui";
 
 export function useLaunch() {
@@ -29,7 +33,14 @@ export function useLaunch() {
   return {
     pending,
     label: pending ? "Продовжити поточну сесію" : "Почати урок",
-    launch: (ids: string[], kind: Session["kind"] = "single") => {
+    launchReview: () => {
+      if (!pending) dispatch({ type: "start_review" });
+      router.push("/learn");
+    },
+    launch: (
+      ids: string[],
+      kind: Exclude<Session["kind"], "review"> = "single",
+    ) => {
       if (!pending) dispatch({ type: "start", ids, kind });
       router.push("/learn");
     },
@@ -74,6 +85,9 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
 export function TodayScreen() {
   const { progress } = useStore();
   const launch = useLaunch();
+  const day = useLocalDay();
+  const due = dueReviews(progress, day);
+  const upcoming = activeReviews(progress).find((r) => r.due > day);
   const c = useTheme();
   const ordered = [...lessons].sort(
     (a, b) =>
@@ -175,7 +189,13 @@ export function TodayScreen() {
           <Icon name="spark" color={c.gold} />
           <View style={{ flex: 1 }}>
             <T variant="heading">Час пригадати</T>
-            <T variant="small">Повернись до своїх відкриттів</T>
+            <T variant="small">
+              {due.length
+                ? `${questionCount(due.length)} для пригадування`
+                : upcoming
+                  ? `Наступне — ${displayDay(upcoming.due)}`
+                  : "Повернись до своїх відкриттів"}
+            </T>
           </View>
           <Icon name="arrow" />
         </View>
@@ -390,7 +410,7 @@ export function KnowledgeScreen() {
           <Icon name="spark" size={32} />
           <View style={{ flex: 1 }}>
             <T variant="heading">Час пригадати</T>
-            <T variant="small">Тренування пройдених історій</T>
+            <T variant="small">Пригадування за розкладом і тренування</T>
           </View>
           <Icon name="arrow" />
         </View>

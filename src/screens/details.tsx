@@ -1,3 +1,7 @@
+import { activeReviews, dueReviews, selectReview } from "../domain/review";
+import { displayDay } from "../domain/calendar";
+import { useLocalDay } from "../ui/useLocalDay";
+import { Companion } from "../ui/atlas";
 import { AtlasScene } from "../ui/atlas";
 import React, { useState } from "react";
 import { Linking, Share, View } from "react-native";
@@ -21,6 +25,7 @@ import {
   SourceLink,
   T,
   useTheme,
+  questionCount,
 } from "../ui";
 import { DiscoverScreen, LessonCard, useLaunch } from "./home";
 
@@ -131,37 +136,90 @@ export function PathScreen() {
 export function ReviewScreen() {
   const { progress } = useStore();
   const launch = useLaunch();
+  const day = useLocalDay();
   const ids = lessons.filter((x) => progress.completed[x.id]).map((x) => x.id);
+  const due = dueReviews(progress, day);
+  const scheduled = activeReviews(progress);
+  const selected = selectReview(progress, day);
+  const future = scheduled.filter((r) => r.due > day);
+  const dates = [...new Set(future.map((r) => r.due))].slice(0, 4);
   return (
     <Screen>
       <Header back title="Пригадати знання" />
       <Icon name="spark" size={48} />
-      <T variant="title">Що залишилось{"\n"}у пам’яті?</T>
-      <T>
-        Повернись до запитань із уже пройдених уроків. Помилка — привід
-        розібратись ще раз.
-      </T>
+      <T variant="eyebrow">Пам’ять любить повертатися</T>
+      <T variant="title">Знайоме.{"\n"}Але чи пам’ятаєш?</T>
       {ids.length ? (
         <>
           <Card>
             <T variant="heading">
-              Доступно {ids.length} {ids.length === 1 ? "урок" : "уроки"}
+              {due.length ? `Час пригадати: ${due.length}` : "На сьогодні все"}
             </T>
-            <T variant="small">
-              У прототипі це дострокове тренування без XP. Календар
-              інтервального повторення з’явиться на етапі навчального рушія.
+            <T>
+              {due.length
+                ? `У цьому раунді — ${questionCount(selected.length)} із пройдених уроків. Без таймера й штрафів.`
+                : future.length
+                  ? `Наступне пригадування — ${displayDay(future[0].due)}. Можна відпочити або потренуватися раніше.`
+                  : "Розклад з’явиться після завершення уроку."}
             </T>
+            {due.length > 0 && (
+              <Button
+                title={launch.pending ? launch.label : "Пригадати за розкладом"}
+                icon="arrow"
+                onPress={launch.launchReview}
+              />
+            )}
           </Card>
-          <Button
-            title={launch.pending ? launch.label : "Потренуватися зараз"}
-            onPress={() => launch.launch(ids, "practice")}
-            icon="arrow"
-          />
+          <Companion>
+            Коли відповідь пригадується легко, повернемося до неї пізніше. Якщо
+            поки не знаєш — спробуємо завтра.
+          </Companion>
+          {dates.length > 0 && (
+            <Card>
+              <T variant="heading">Найближчі повернення</T>
+              {dates.map((date) => (
+                <View
+                  key={date}
+                  style={{
+                    flexDirection: "row",
+                    gap: 12,
+                    justifyContent: "space-between",
+                  }}
+                >
+                  <T style={{ flexShrink: 1 }}>{displayDay(date)}</T>
+                  <T variant="small">
+                    {questionCount(future.filter((r) => r.due === date).length)}
+                  </T>
+                </View>
+              ))}
+              <T variant="small">
+                Дати змінюються після відповідей. Пропущений день нічого не
+                стирає.
+              </T>
+            </Card>
+          )}
+          <Card>
+            <T variant="heading">Хочеться раніше?</T>
+            <T variant="small">
+              Дострокове тренування не змінює розклад і не додає XP.
+            </T>
+            <Button
+              title={launch.pending ? launch.label : "Потренуватися зараз"}
+              variant="secondary"
+              onPress={() => launch.launch(ids, "practice")}
+            />
+          </Card>
+          <T variant="small">
+            За підтверджене пригадування у строк — 5 XP, до 25 XP на день. «Поки
+            не знаю» переносить запитання на завтра без XP. Розклад — початкова
+            модель 1/3/7/14/30 днів; її ефективність для цього застосунку ще не
+            перевірена.
+          </T>
         </>
       ) : (
         <Empty
           title="Спершу — маленьке відкриття"
-          description="Після першого уроку тут з’являться запитання для пригадування."
+          description="Після першого завершеного уроку запитання заплануються на наступний день."
           action={
             <Button
               title="Обрати урок"
@@ -270,8 +328,8 @@ export function PrivacyScreen() {
       <Icon name="shield" size={48} />
       <T variant="title">Твої знання.{"\n"}Твої дані.</T>
       <T>
-        Прототип зберігає інтереси, відповіді, завершені уроки, XP, закладки й
-        тему лише на цьому пристрої.
+        Прототип зберігає інтереси, відповіді, стан дослідів, розклад
+        повторення, завершені уроки, XP, закладки й тему лише на цьому пристрої.
       </T>
       <Card>
         <T variant="heading">Без реєстрації й реклами</T>

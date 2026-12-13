@@ -1,5 +1,6 @@
 export type Question = {
   id: string;
+  assessmentVersion: string;
   prompt: string;
   explanation: string;
   source: string;
@@ -38,9 +39,27 @@ export interface Session {
   questionIndex: number;
   phase: "lesson" | "experiment" | "question" | "feedback" | "result" | "done";
   experiment?: { depth: number; prediction: "red" | "blue" | "equal" | null };
+  fuelExperiment?: { level: 0 | 1; prediction: "pressure" | "litres" | null };
+  attentionExperiment?: {
+    stage: "ready" | "observe" | "predict" | "reveal";
+    mode: "visual" | "text";
+    answer: string | null;
+  };
+  reviewQuestionIds?: string[];
+  reviewVersions?: Record<string, string>;
+  reviewXp?: number;
   answers: Record<string, Feedback>;
-  kind: "daily" | "single" | "practice" | "game";
+  kind: "daily" | "single" | "practice" | "game" | "review";
   awardedLessonIds: string[];
+}
+export interface ReviewItem {
+  questionId: string;
+  lessonId: string;
+  assessmentVersion: string;
+  stage: number;
+  due: string;
+  lapses: number;
+  lastReviewedOn?: string;
 }
 export interface Progress {
   version: 1;
@@ -53,6 +72,7 @@ export interface Progress {
   completed: Record<string, string>;
   days: string[];
   awards: Record<string, number>;
+  review?: Record<string, ReviewItem>;
   session: Session | null;
 }
 export const initialProgress: Progress = {
@@ -65,5 +85,6 @@ export const initialProgress: Progress = {
   completed: {},
   days: [],
   awards: {},
+  review: {},
   session: null,
 };

@@ -31,6 +31,11 @@ import Svg, {
 import { useTheme } from "./theme";
 import { Icon, type IconName } from "./Icon";
 export { Icon, useTheme };
+export function questionCount(count: number): string {
+  const last = count % 10,
+    hundred = count % 100;
+  return `${count} ${last >= 1 && last <= 4 && (hundred < 11 || hundred > 14) ? "запитання" : "запитань"}`;
+}
 export const art = {
   ocean: require("../../docs/assets/ocean-blue.webp"),
   fuel: require("../../docs/assets/fuel-nozzle.webp"),

@@ -136,7 +136,7 @@ test("phone widths have no horizontal overflow and capture approved direction", 
   page,
 }) => {
   await onboard(page);
-  await mkdir("docs/pixel-atlas", { recursive: true });
+  await mkdir("docs/learning-cycle", { recursive: true });
   for (const width of [320, 390, 430]) {
     await page.setViewportSize({ width, height: 844 });
     expect(
@@ -156,7 +156,7 @@ test("phone widths have no horizontal overflow and capture approved direction", 
   expect(nav).not.toBeNull();
   expect(cta!.y + cta!.height).toBeLessThan(nav!.y);
   await page.screenshot({
-    path: "docs/pixel-atlas/today-dark.png",
+    path: "docs/learning-cycle/today-dark.png",
     fullPage: true,
   });
   await page.goto("/settings");
@@ -166,7 +166,7 @@ test("phone widths have no horizontal overflow and capture approved direction", 
     page.getByRole("textbox", { name: "Пошук у бібліотеці" }),
   ).toBeVisible();
   await page.screenshot({
-    path: "docs/pixel-atlas/worlds-light.png",
+    path: "docs/learning-cycle/worlds-light.png",
     fullPage: true,
   });
 });
@@ -183,7 +183,7 @@ test("atlas worlds filter real lessons and water experiment persists without ear
   await expect(
     page.getByRole("button", { name: /Відкрити: Як пістолет/ }),
   ).toBeVisible();
-  await page.screenshot({ path: "docs/pixel-atlas/worlds-dark.png" });
+  await page.screenshot({ path: "docs/learning-cycle/worlds-dark.png" });
   await page.setViewportSize({ width: 320, height: 844 });
   for (const name of [
     "Світ: Обсерваторія",
@@ -218,7 +218,7 @@ test("atlas worlds filter real lessons and water experiment persists without ear
   await expect(page.getByTestId("experiment-description")).toContainText(
     "Червоного залишилося менше",
   );
-  await page.screenshot({ path: "docs/pixel-atlas/experiment-dark.png" });
+  await page.screenshot({ path: "docs/learning-cycle/experiment-dark.png" });
   await page.reload();
   await expect(
     page.getByRole("radio", { name: "Синього", exact: true }),

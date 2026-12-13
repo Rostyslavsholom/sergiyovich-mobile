@@ -1,8 +1,14 @@
 import type { Answer, Progress, Question, Session, Lesson } from "./model.ts";
 
-export function localDay(date = new Date()): string {
-  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
-}
+import { localDay } from "./calendar.ts";
+export { localDay } from "./calendar.ts";
+import {
+  seedExistingCompletions,
+  validateReviews,
+  validReviewSession,
+} from "./review.ts";
+import { validActivities } from "./activities.ts";
+
 export function parseNumber(text: string): number | undefined {
   const value = text.trim();
   if (!/^[+-]?\d+(?:[.,]\d+)?$/.test(value)) return undefined;
@@ -33,7 +39,9 @@ export function makeSession(
     kind,
     lessonIndex: 0,
     questionIndex: 0,
-    phase: kind === "game" || kind === "practice" ? "question" : "lesson",
+    phase: ["game", "practice", "review"].includes(kind)
+      ? "question"
+      : "lesson",
     answers: {},
     awardedLessonIds: [],
   };
@@ -41,7 +49,12 @@ export function makeSession(
 export function questionsFor(
   lesson: Lesson,
   kind: Session["kind"],
+  reviewIds?: string[],
 ): Question[] {
+  if (kind === "review")
+    return (reviewIds || []).flatMap((id) =>
+      lesson.questions.filter((q) => q.id === id),
+    );
   return kind === "game"
     ? lesson.questions.filter((x) => x.type === "boolean")
     : lesson.questions;
@@ -152,7 +165,9 @@ export function restoreProgress(raw: string | null): Progress {
         "result",
         "done",
       ].includes(p.session.phase) ||
-      !["daily", "single", "practice", "game"].includes(p.session.kind) ||
+      !["daily", "single", "practice", "game", "review"].includes(
+        p.session.kind,
+      ) ||
       !p.session.answers ||
       typeof p.session.day !== "string")
   )
@@ -171,19 +186,16 @@ export function restoreProgress(raw: string | null): Progress {
     throw new Error("Некоректні збережені відповіді");
   if (p.guideEnabled !== undefined && typeof p.guideEnabled !== "boolean")
     throw new Error("Некоректне налаштування провідника");
-  const experiment = p.session?.experiment;
   if (
-    (experiment &&
-      (!Number.isInteger(experiment.depth) ||
-        experiment.depth < 0 ||
-        experiment.depth > 3 ||
-        !["red", "blue", "equal", null].includes(experiment.prediction))) ||
-    (p.session?.phase === "experiment" &&
-      (!experiment ||
-        p.session.lessonIds[p.session.lessonIndex] !== "lesson-ocean-blue" ||
-        ["game", "practice"].includes(p.session.kind)))
+    p.session &&
+    (!validActivities(p.session) || !validReviewSession(p.session))
   )
-    throw new Error("Некоректний крок досліду");
+    throw new Error("Некоректний крок навчання");
+  if (p.review !== undefined && !validateReviews(p.review))
+    throw new Error("Некоректний розклад повторення");
+  // Older v1 saves have no review schedule; grant a quiet first day after upgrade.
+  if (p.review === undefined)
+    return seedExistingCompletions({ ...p, review: {} });
   return p;
 }
 export function freshProgress(): Progress {
@@ -197,6 +209,7 @@ export function freshProgress(): Progress {
     completed: {},
     days: [],
     awards: {},
+    review: {},
     session: null,
   };
 }

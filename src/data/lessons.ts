@@ -24,6 +24,7 @@ export const lessons: Lesson[] = [
     questions: [
       {
         id: "q-ocean-absorption",
+        assessmentVersion: "demo-v1",
         type: "choice",
         prompt: "Яку частину видимого світла вода поглинає сильніше?",
         options: [
@@ -38,6 +39,7 @@ export const lessons: Lesson[] = [
       },
       {
         id: "q-ocean-clean",
+        assessmentVersion: "demo-v1",
         type: "boolean",
         prompt: "Насичено-синій колір моря гарантує, що вода чиста й безпечна.",
         answer: false,
@@ -71,6 +73,7 @@ export const lessons: Lesson[] = [
     questions: [
       {
         id: "q-fuel-image",
+        assessmentVersion: "demo-v1",
         type: "image",
         image: "fuel",
         prompt: "Який пристрій показано на ілюстрації?",
@@ -89,6 +92,7 @@ export const lessons: Lesson[] = [
       },
       {
         id: "q-fuel-sensor",
+        assessmentVersion: "demo-v1",
         type: "choice",
         prompt: "На що реагує механізм автоматичного відсікання?",
         options: [
@@ -126,6 +130,7 @@ export const lessons: Lesson[] = [
     questions: [
       {
         id: "q-light-speed",
+        assessmentVersion: "demo-v1",
         type: "number",
         prompt: "Яка приблизна швидкість світла у вакуумі?",
         unit: "км/с",
@@ -138,6 +143,7 @@ export const lessons: Lesson[] = [
       },
       {
         id: "q-light-water",
+        assessmentVersion: "demo-v1",
         type: "boolean",
         prompt: "У воді світло поширюється так само швидко, як у вакуумі.",
         answer: false,
@@ -170,6 +176,7 @@ export const lessons: Lesson[] = [
     questions: [
       {
         id: "q-attention-notice",
+        assessmentVersion: "demo-v1",
         type: "boolean",
         prompt:
           "Якщо людина дивиться в певний бік, вона обов’язково помітить усі події там.",
@@ -180,6 +187,7 @@ export const lessons: Lesson[] = [
       },
       {
         id: "q-attention-task",
+        assessmentVersion: "demo-v1",
         type: "choice",
         prompt: "Що найточніше описує неуважну сліпоту?",
         options: [

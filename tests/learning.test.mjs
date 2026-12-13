@@ -210,12 +210,12 @@ test("water experiment resumes prediction and path without awarding XP", () => {
   assert.equal(totalXp(finish(questions)), 20);
 });
 test("experiment cannot open on other lessons or replace question feedback", () => {
-  const fuel = reducer(freshProgress(), {
+  const light = reducer(freshProgress(), {
     type: "start",
-    ids: ["lesson-fuel-nozzle"],
+    ids: ["lesson-light"],
     kind: "single",
   });
-  assert.equal(reducer(fuel, { type: "experiment" }), fuel);
+  assert.equal(reducer(light, { type: "experiment" }), light);
   let ocean = reducer(freshProgress(), {
     type: "start",
     ids: ["lesson-ocean-blue"],
