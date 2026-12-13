@@ -4,6 +4,8 @@ import { router } from "expo-router";
 import Svg, { Line, Rect, Text as SvgText } from "react-native-svg";
 import { lessonById } from "../data/lessons";
 import { parseNumber, questionsFor } from "../domain/engine";
+import { Companion } from "../ui/atlas";
+import { WaterExperiment } from "./experiment";
 import type { Answer, Question } from "../domain/model";
 import { useStore } from "../state/store";
 import {
@@ -11,6 +13,7 @@ import {
   Button,
   Card,
   Cover,
+  Chip,
   DemoNote,
   Empty,
   Icon,
@@ -205,6 +208,7 @@ export function WaterDiagram() {
 export function LearnScreen() {
   const { progress, dispatch } = useStore();
   const c = useTheme();
+  const [deep, setDeep] = useState(false);
   const session = progress.session;
   if (!session)
     return (
@@ -260,7 +264,7 @@ export function LearnScreen() {
         <Bar
           value={
             (session.lessonIndex +
-              (session.phase === "lesson"
+              (session.phase === "lesson" || session.phase === "experiment"
                 ? 0
                 : session.phase === "result"
                   ? 1
@@ -282,17 +286,37 @@ export function LearnScreen() {
             </T>
             <T variant="title">{lesson.subtitle}</T>
           </View>
-          <Cover kind={lesson.cover} />
-          {lesson.paragraphs.map((p, i) => (
+          <View style={{ flexDirection: "row", gap: 8 }}>
+            <Chip
+              label="Коротко"
+              selected={!deep}
+              onPress={() => setDeep(false)}
+            />
+            <Chip
+              label="Глибше"
+              selected={deep}
+              onPress={() => setDeep(true)}
+            />
+          </View>
+          <Cover kind={lesson.cover} height={180} />
+          {(deep ? lesson.paragraphs : lesson.short).map((p, i) => (
             <T key={i}>{p}</T>
           ))}
-          {lesson.cover === "ocean" && <WaterDiagram />}
+          {deep && lesson.cover === "ocean" && <WaterDiagram />}
           <Card>
             <Icon name="spark" color={c.gold} />
             <T>{lesson.takeaway}</T>
           </Card>
           <SourceLink url={lesson.source} />
+          {lesson.cover === "ocean" && (
+            <Button
+              title="Спробувати самому"
+              icon="spark"
+              onPress={() => dispatch({ type: "experiment" })}
+            />
+          )}
           <Button
+            variant={lesson.cover === "ocean" ? "secondary" : "primary"}
             title="Перевірити себе"
             icon="arrow"
             onPress={() => dispatch({ type: "questions" })}
@@ -300,6 +324,7 @@ export function LearnScreen() {
           <DemoNote />
         </>
       )}
+      {session.phase === "experiment" && <WaterExperiment />}
       {session.phase === "question" && question && (
         <>
           <T variant="eyebrow">Поміркуймо разом</T>
@@ -347,6 +372,10 @@ export function LearnScreen() {
             </T>
             <T>{question.explanation}</T>
           </Card>
+          <Companion>
+            Пояснення допомагає більше за вгадування. Можеш повернутися до нього
+            у будь-який момент цього кроку.
+          </Companion>
           <SourceLink url={question.source} />
           <Button
             title="Далі"

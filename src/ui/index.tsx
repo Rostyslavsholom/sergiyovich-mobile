@@ -1,12 +1,9 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect } from "react";
 import {
   ActivityIndicator,
-  AccessibilityInfo,
   Linking,
-  Platform,
   Pressable,
   ScrollView,
-  StyleSheet,
   Text,
   TextInput,
   View,
@@ -15,7 +12,6 @@ import {
 } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Image } from "expo-image";
-import { BlurView } from "expo-blur";
 import { router } from "expo-router";
 import Animated, {
   useSharedValue,
@@ -105,26 +101,43 @@ export function Screen({
     >
       <View
         pointerEvents="none"
-        style={{
-          position: "absolute",
-          right: -130,
-          top: -150,
-          width: 360,
-          height: 360,
-          borderRadius: 180,
-          backgroundColor: c.isDark ? "#8560C712" : "#8560C70B",
-        }}
-      />
+        style={{ position: "absolute", top: 0, left: 0, right: 0, height: 280 }}
+      >
+        <Svg
+          width="100%"
+          height="100%"
+          viewBox="0 0 400 280"
+          accessible={false}
+        >
+          {[
+            [26, 32],
+            [349, 72],
+            [140, 130],
+            [371, 220],
+            [63, 244],
+          ].map(([x, y]) => (
+            <Rect
+              key={x}
+              x={x}
+              y={y}
+              width={2}
+              height={2}
+              fill={c.gold}
+              opacity={0.3}
+            />
+          ))}
+        </Svg>
+      </View>
       <ScrollView
         keyboardShouldPersistTaps="handled"
         contentContainerStyle={{
-          padding: 24,
+          padding: 20,
           paddingBottom: tabs ? 140 : 48,
           alignItems: "center",
           flexGrow: 1,
         }}
       >
-        <View style={{ width: "100%", maxWidth: 600, gap: 22 }}>
+        <View style={{ width: "100%", maxWidth: 600, gap: 20 }}>
           {children}
         </View>
       </ScrollView>
@@ -172,7 +185,7 @@ export function Button({
       onPress={onPress}
       style={({ pressed }) => ({
         minHeight: 52,
-        borderRadius: 17,
+        borderRadius: 14,
         paddingHorizontal: 18,
         paddingVertical: 13,
         backgroundColor:
@@ -306,7 +319,7 @@ export function Card({
 }) {
   const c = useTheme();
   const css = {
-    borderRadius: 24,
+    borderRadius: 18,
     borderWidth: 1,
     borderColor: c.border,
     backgroundColor: c.surface,
@@ -587,41 +600,24 @@ export function Glass({
   style?: ViewStyle;
 }) {
   const c = useTheme();
-  const [reduceTransparency, setReduceTransparency] = useState(true);
-  useEffect(() => {
-    if (Platform.OS !== "ios") return;
-    AccessibilityInfo.isReduceTransparencyEnabled().then(setReduceTransparency);
-    const listener = AccessibilityInfo.addEventListener(
-      "reduceTransparencyChanged",
-      setReduceTransparency,
-    );
-    return () => listener.remove();
-  }, []);
   return (
     <View
       style={[
         {
-          backgroundColor:
-            Platform.OS === "ios" && !reduceTransparency ? c.glass : c.surface,
+          backgroundColor: c.surface,
           borderWidth: 1,
           borderColor: c.border,
-          borderRadius: 28,
+          borderRadius: 20,
           overflow: "hidden",
         },
         style,
       ]}
     >
-      {Platform.OS === "ios" && !reduceTransparency && (
-        <BlurView
-          intensity={35}
-          tint={c.isDark ? "dark" : "light"}
-          style={StyleSheet.absoluteFill}
-        />
-      )}
       {children}
     </View>
   );
 }
+
 export function Loading() {
   const c = useTheme();
   return (

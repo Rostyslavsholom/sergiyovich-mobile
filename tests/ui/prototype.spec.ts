@@ -71,7 +71,7 @@ test("daily flow, all four formats, reload resume and no duplicate rewards", asy
   await expect(page.getByText(/70 XP/)).toBeVisible();
   await page.reload();
   await expect(page.getByText(/70 XP/)).toBeVisible();
-  await page.getByRole("tab", { name: "Цікаве", exact: true }).click();
+  await page.getByRole("tab", { name: "Світи", exact: true }).click();
   await page
     .getByRole("button", { name: "Відкрити: Чому море насправді синє?" })
     .click();
@@ -90,7 +90,7 @@ test("saved/search, dark/light theme, paths, game and two-step reset", async ({
   page,
 }) => {
   await onboard(page);
-  await page.getByRole("tab", { name: "Цікаве", exact: true }).click();
+  await page.getByRole("tab", { name: "Світи", exact: true }).click();
   await page.getByRole("textbox", { name: "Пошук у бібліотеці" }).fill("море");
   await expect(page.getByRole("button", { name: /Відкрити:/ })).toHaveCount(1);
   await page
@@ -136,7 +136,7 @@ test("phone widths have no horizontal overflow and capture approved direction", 
   page,
 }) => {
   await onboard(page);
-  await mkdir("docs/sprint-1", { recursive: true });
+  await mkdir("docs/pixel-atlas", { recursive: true });
   for (const width of [320, 390, 430]) {
     await page.setViewportSize({ width, height: 844 });
     expect(
@@ -146,8 +146,17 @@ test("phone widths have no horizontal overflow and capture approved direction", 
     ).toBe(true);
   }
   await page.setViewportSize({ width: 390, height: 844 });
+  const cta = await page
+    .getByRole("button", { name: "Почати добірку", exact: true })
+    .boundingBox();
+  const nav = await page
+    .getByRole("tab", { name: "Сьогодні", exact: true })
+    .boundingBox();
+  expect(cta).not.toBeNull();
+  expect(nav).not.toBeNull();
+  expect(cta!.y + cta!.height).toBeLessThan(nav!.y);
   await page.screenshot({
-    path: "docs/sprint-1/today-dark.png",
+    path: "docs/pixel-atlas/today-dark.png",
     fullPage: true,
   });
   await page.goto("/settings");
@@ -157,7 +166,84 @@ test("phone widths have no horizontal overflow and capture approved direction", 
     page.getByRole("textbox", { name: "Пошук у бібліотеці" }),
   ).toBeVisible();
   await page.screenshot({
-    path: "docs/sprint-1/discover-light.png",
+    path: "docs/pixel-atlas/worlds-light.png",
     fullPage: true,
   });
+});
+
+test("atlas worlds filter real lessons and water experiment persists without early reward", async ({
+  page,
+}) => {
+  await onboard(page);
+  await page.getByRole("tab", { name: "Світи", exact: true }).click();
+  await page
+    .getByRole("radio", { name: "Світ: Майстерня", exact: true })
+    .click();
+  await expect(page.getByRole("button", { name: /Відкрити:/ })).toHaveCount(1);
+  await expect(
+    page.getByRole("button", { name: /Відкрити: Як пістолет/ }),
+  ).toBeVisible();
+  await page.screenshot({ path: "docs/pixel-atlas/worlds-dark.png" });
+  await page.setViewportSize({ width: 320, height: 844 });
+  for (const name of [
+    "Світ: Обсерваторія",
+    "Світ: Майстерня",
+    "Світ: Бібліотека людини",
+  ]) {
+    const box = await page
+      .getByRole("radio", { name, exact: true })
+      .boundingBox();
+    expect(box).not.toBeNull();
+    expect(box!.height).toBeGreaterThanOrEqual(44);
+    expect(box!.x).toBeGreaterThanOrEqual(0);
+    expect(box!.x + box!.width).toBeLessThanOrEqual(320);
+  }
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole("radio", { name: "Список", exact: true }).click();
+  await page
+    .getByRole("button", { name: "Світ: Обсерваторія", exact: true })
+    .click();
+  await expect(page.getByRole("button", { name: /Відкрити:/ })).toHaveCount(2);
+  await page.getByRole("tab", { name: "Сьогодні", exact: true }).click();
+  await page.getByRole("button", { name: "Почати добірку" }).click();
+  await page.getByRole("radio", { name: "Глибше", exact: true }).click();
+  await expect(
+    page.getByText("Шлях світла у воді", { exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Спробувати самому" }).click();
+  await page.getByRole("radio", { name: "Синього", exact: true }).click();
+  await page
+    .getByRole("radio", { name: "Дуже довгий шлях", exact: true })
+    .click();
+  await expect(page.getByTestId("experiment-description")).toContainText(
+    "Червоного залишилося менше",
+  );
+  await page.screenshot({ path: "docs/pixel-atlas/experiment-dark.png" });
+  await page.reload();
+  await expect(
+    page.getByRole("radio", { name: "Синього", exact: true }),
+  ).toHaveAttribute("aria-checked", "true");
+  await expect(
+    page.getByRole("radio", { name: "Дуже довгий шлях", exact: true }),
+  ).toHaveAttribute("aria-checked", "true");
+  await page.goto("/progress");
+  await expect(page.getByText(/0 XP/)).toBeVisible();
+  await expect(page.getByText("Ще не знайдено", { exact: false })).toHaveCount(
+    3,
+  );
+  await page.goto("/learn");
+  await page.getByRole("button", { name: "Перейти до запитань" }).click();
+  await expect(
+    page.getByRole("radio", { name: "Червону", exact: true }),
+  ).toBeVisible();
+  await page.goto("/settings");
+  await page.getByRole("radio", { name: "Без підказок", exact: true }).click();
+  await page.reload();
+  await expect(
+    page.getByRole("radio", { name: "Без підказок", exact: true }),
+  ).toHaveAttribute("aria-checked", "true");
+  await page.goto("/");
+  await expect(
+    page.getByText("Ліхтарик підказує", { exact: true }),
+  ).toHaveCount(0);
 });

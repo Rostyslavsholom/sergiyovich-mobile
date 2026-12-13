@@ -16,6 +16,13 @@ export type Action =
   | { type: "save" | "read"; id: string }
   | { type: "start"; ids: string[]; kind: Session["kind"] }
   | { type: "questions" }
+  | { type: "guide"; enabled: boolean }
+  | { type: "experiment" }
+  | {
+      type: "experiment_change";
+      depth: number;
+      prediction: "red" | "blue" | "equal" | null;
+    }
   | { type: "answer"; answer: Answer }
   | { type: "next" }
   | { type: "reset" };
@@ -27,6 +34,8 @@ export function reducer(state: Progress, action: Action): Progress {
       return freshProgress();
     case "onboard":
       return { ...state, onboarded: true, interests: action.interests };
+    case "guide":
+      return { ...state, guideEnabled: action.enabled };
     case "theme":
       return { ...state, theme: action.theme };
     case "save":
@@ -53,7 +62,39 @@ export function reducer(state: Progress, action: Action): Progress {
   if (!lesson) return state;
   const questions = questionsFor(lesson, session.kind);
   const question = questions[session.questionIndex];
-  if (action.type === "questions" && session.phase === "lesson")
+  if (
+    action.type === "experiment" &&
+    session.phase === "lesson" &&
+    lesson.id === "lesson-ocean-blue"
+  )
+    return {
+      ...state,
+      session: {
+        ...session,
+        phase: "experiment",
+        experiment: session.experiment || { depth: 0, prediction: null },
+      },
+    };
+  if (
+    action.type === "experiment_change" &&
+    session.phase === "experiment" &&
+    lesson.id === "lesson-ocean-blue" &&
+    Number.isInteger(action.depth) &&
+    action.depth >= 0 &&
+    action.depth <= 3 &&
+    ["red", "blue", "equal", null].includes(action.prediction)
+  )
+    return {
+      ...state,
+      session: {
+        ...session,
+        experiment: { depth: action.depth, prediction: action.prediction },
+      },
+    };
+  if (
+    action.type === "questions" &&
+    (session.phase === "lesson" || session.phase === "experiment")
+  )
     return { ...state, session: { ...session, phase: "question" } };
   if (action.type === "answer" && session.phase === "question" && question) {
     return {
@@ -112,6 +153,7 @@ export function reducer(state: Progress, action: Action): Progress {
                 : "lesson",
             lessonIndex: session.lessonIndex + 1,
             questionIndex: 0,
+            experiment: undefined,
           },
         };
       const next =

@@ -175,3 +175,80 @@ test("level thresholds reflect earned XP, with finite range at highest level", (
   assert.equal(levelFor(6000).fraction, 1);
   assert.equal(levelFor(6000).next, null);
 });
+
+test("water experiment resumes prediction and path without awarding XP", () => {
+  let state = reducer(freshProgress(), {
+    type: "start",
+    ids: ["lesson-ocean-blue"],
+    kind: "single",
+  });
+  state = reducer(state, { type: "experiment" });
+  assert.equal(state.session.phase, "experiment");
+  state = reducer(state, {
+    type: "experiment_change",
+    depth: 3,
+    prediction: "blue",
+  });
+  const restored = restoreProgress(JSON.stringify(state));
+  assert.deepEqual(restored.session.experiment, {
+    depth: 3,
+    prediction: "blue",
+  });
+  assert.equal(totalXp(restored), 0);
+  assert.deepEqual(restored.completed, {});
+  assert.equal(reducer(restored, { type: "answer", answer: "red" }), restored);
+  assert.equal(
+    reducer(restored, {
+      type: "experiment_change",
+      depth: 4,
+      prediction: "red",
+    }),
+    restored,
+  );
+  const questions = reducer(restored, { type: "questions" });
+  assert.equal(questions.session.phase, "question");
+  assert.equal(totalXp(finish(questions)), 20);
+});
+test("experiment cannot open on other lessons or replace question feedback", () => {
+  const fuel = reducer(freshProgress(), {
+    type: "start",
+    ids: ["lesson-fuel-nozzle"],
+    kind: "single",
+  });
+  assert.equal(reducer(fuel, { type: "experiment" }), fuel);
+  let ocean = reducer(freshProgress(), {
+    type: "start",
+    ids: ["lesson-ocean-blue"],
+    kind: "single",
+  });
+  ocean = reducer(ocean, { type: "questions" });
+  ocean = reducer(ocean, { type: "answer", answer: "red" });
+  assert.equal(reducer(ocean, { type: "experiment" }), ocean);
+});
+test("existing v1 progress and feedback survive atlas upgrade; invalid experiment is rejected", () => {
+  let old = reducer(freshProgress(), {
+    type: "start",
+    ids: ["lesson-ocean-blue"],
+    kind: "single",
+  });
+  old = reducer(old, { type: "questions" });
+  old = reducer(old, { type: "answer", answer: "red" });
+  old = reducer(old, { type: "save", id: "article-ocean-blue" });
+  assert.deepEqual(restoreProgress(JSON.stringify(old)), old);
+  const withGuide = reducer(old, { type: "guide", enabled: false });
+  assert.equal(restoreProgress(JSON.stringify(withGuide)).guideEnabled, false);
+  assert.deepEqual(withGuide.session, old.session);
+  for (const experiment of [
+    { depth: -1, prediction: null },
+    { depth: 0, prediction: "invalid" },
+  ]) {
+    assert.throws(() =>
+      restoreProgress(
+        JSON.stringify({
+          ...old,
+          session: { ...old.session, phase: "experiment", experiment },
+        }),
+      ),
+    );
+  }
+});

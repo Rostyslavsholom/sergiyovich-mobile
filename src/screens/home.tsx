@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Pressable, View } from "react-native";
 import { router } from "expo-router";
 import { lessons, categories, paths } from "../data/lessons";
+import { worlds, worldFor } from "../data/worlds";
+import { AtlasScene, Companion, WorldMap, WorldBadge } from "../ui/atlas";
 import type { Lesson, Session } from "../domain/model";
 import { levelFor, localDay, newLessonIds, totalXp } from "../domain/engine";
 import { useStore } from "../state/store";
@@ -10,7 +12,6 @@ import {
   Button,
   Card,
   Chip,
-  Cover,
   DemoNote,
   Empty,
   Header,
@@ -47,8 +48,8 @@ export function LessonCard({ lesson }: { lesson: Lesson }) {
           router.push({ pathname: "/article/[id]", params: { id: lesson.id } })
         }
       >
-        <Cover kind={lesson.cover} height={190} />
-        <View style={{ padding: 19, gap: 9 }}>
+        <View style={{ padding: 18, paddingRight: 67, gap: 9 }}>
+          <WorldBadge category={lesson.category} />
           <T variant="eyebrow">{lesson.category}</T>
           <T variant="heading">{lesson.title}</T>
           <T variant="small">
@@ -96,20 +97,19 @@ export function TodayScreen() {
           />
         }
       />
-      <View style={{ gap: 12 }}>
-        <T variant="eyebrow">Твої маленькі відкриття</T>
-        <T variant="title">Світ цікавіший,{"\n"}ніж здається.</T>
-        <T variant="small" style={{ fontSize: 15, lineHeight: 24 }}>
-          Три історії. Кілька нових думок.{"\n"}Десять хвилин для себе.
+      <View style={{ gap: 6 }}>
+        <T variant="eyebrow" style={{ color: c.gold }}>
+          Піксельний атлас
         </T>
+        <T variant="title">Що відкриємо сьогодні?</T>
+        <T variant="small">Зазирни за звичне. Там завжди є щось цікаве.</T>
       </View>
+      <AtlasScene height={195} />
       {launch.pending ? (
         <Card>
           <Icon name="book" size={30} />
           <T variant="heading">Твоє відкриття чекає</T>
-          <T variant="small">
-            Продовжимо з того місця, де ти зупинився. Відповіді вже збережені.
-          </T>
+          <T variant="small">Продовжимо з того місця, де ти зупинився.</T>
           <Button
             title="Продовжити добірку"
             icon="arrow"
@@ -131,13 +131,12 @@ export function TodayScreen() {
       ) : first ? (
         <View style={{ gap: 16 }}>
           <Card style={{ padding: 0, overflow: "hidden" }}>
-            <Cover kind={first.cover} height={190} />
-            <View style={{ padding: 22, gap: 10 }}>
+            <View style={{ padding: 18, gap: 8 }}>
               <T variant="eyebrow">
                 Сьогодні · {ids.length}{" "}
                 {ids.length === 1 ? "історія" : "історії"}
               </T>
-              <T variant="heading" style={{ fontSize: 27, lineHeight: 34 }}>
+              <T variant="heading" style={{ fontSize: 24, lineHeight: 31 }}>
                 {first.title}
               </T>
               <T variant="small">
@@ -168,19 +167,19 @@ export function TodayScreen() {
           }
         />
       )}
-      <View
-        style={{
-          flexDirection: "row",
-          alignItems: "center",
-          gap: 12,
-          padding: 5,
-        }}
-      >
-        <Icon name="spark" color={c.gold} />
-        <T variant="small" style={{ flex: 1 }}>
-          Кожне маленьке відкриття — вже крок уперед.
-        </T>
-      </View>
+      <Companion>
+        Можна помилятися й повертатися пізніше. Цікавість не має дедлайну.
+      </Companion>
+      <Card onPress={() => router.push("/review")} label="Час пригадати">
+        <View style={{ flexDirection: "row", gap: 12, alignItems: "center" }}>
+          <Icon name="spark" color={c.gold} />
+          <View style={{ flex: 1 }}>
+            <T variant="heading">Час пригадати</T>
+            <T variant="small">Повернись до своїх відкриттів</T>
+          </View>
+          <Icon name="arrow" />
+        </View>
+      </Card>
       <DemoNote />
     </Screen>
   );
@@ -193,8 +192,13 @@ export function DiscoverScreen({
   searchOnly?: boolean;
 }) {
   const { progress } = useStore();
+  const c = useTheme();
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Усе");
+  const [worldId, setWorldId] = useState("all");
+  const [map, setMap] = useState(true);
+  const showWorlds = !savedOnly && !searchOnly;
+  const selectedWorld = worlds.find((x) => x.id === worldId);
   const normalized = query
     .toLocaleLowerCase("uk-UA")
     .replace(/[’ʼ`]/g, "'")
@@ -203,6 +207,7 @@ export function DiscoverScreen({
     (x) =>
       (!savedOnly || progress.saved.includes(x.articleId)) &&
       (category === "Усе" || x.category === category) &&
+      (!selectedWorld || selectedWorld.categories.includes(x.category)) &&
       `${x.title} ${x.subtitle} ${x.category}`
         .toLocaleLowerCase("uk-UA")
         .replace(/[’ʼ`]/g, "'")
@@ -228,16 +233,70 @@ export function DiscoverScreen({
         <T variant="title">
           {savedOnly
             ? "Те, до чого хочеться повернутись."
-            : "Куди веде твоя цікавість?"}
+            : searchOnly
+              ? "Знайди своє відкриття."
+              : "Три світи. Безліч запитань."}
         </T>
       </View>
+      {showWorlds && (
+        <>
+          <View style={{ flexDirection: "row", gap: 8 }}>
+            <Chip label="Карта" selected={map} onPress={() => setMap(true)} />
+            <Chip
+              label="Список"
+              selected={!map}
+              onPress={() => setMap(false)}
+            />
+            <Chip
+              label="Усі світи"
+              selected={worldId === "all"}
+              onPress={() => {
+                setWorldId("all");
+                setCategory("Усе");
+              }}
+            />
+          </View>
+          {map ? (
+            <WorldMap
+              selected={worldId}
+              onSelect={(id) => {
+                setWorldId(id);
+                setCategory("Усе");
+              }}
+            />
+          ) : (
+            <View style={{ gap: 10 }}>
+              {worlds.map((w) => (
+                <Card
+                  key={w.id}
+                  onPress={() => {
+                    setWorldId(w.id);
+                    setCategory("Усе");
+                  }}
+                  label={`Світ: ${w.title}`}
+                  style={{ borderColor: worldId === w.id ? c.gold : c.border }}
+                >
+                  <T variant="heading">{w.title}</T>
+                  <T variant="small">{w.description}</T>
+                </Card>
+              ))}
+            </View>
+          )}
+          {selectedWorld && (
+            <View style={{ gap: 4 }}>
+              <T variant="heading">{selectedWorld.title}</T>
+              <T variant="small">{selectedWorld.description}</T>
+            </View>
+          )}
+        </>
+      )}
       <Input
         label="Пошук у бібліотеці"
         placeholder="Шукати історію або тему"
         value={query}
         onChangeText={setQuery}
       />
-      {!savedOnly && (
+      {!savedOnly && !showWorlds && (
         <View style={{ flexDirection: "row", gap: 8, flexWrap: "wrap" }}>
           {categories.map((x) => (
             <Chip
@@ -278,6 +337,9 @@ export function GamesScreen() {
   return (
     <Screen tabs>
       <Header title="Ігри" />
+      <Companion>
+        Спробуй здогадатися. Після кожної відповіді розберемо, чому саме так.
+      </Companion>
       <View style={{ gap: 10 }}>
         <T variant="eyebrow">Коротка розминка для цікавості</T>
         <T variant="title">А що, як{"\n"}перевірити себе?</T>
@@ -430,6 +492,38 @@ export function ProgressScreen() {
       ) : (
         <T variant="small">Точність з’явиться після перших відповідей.</T>
       )}
+      <T variant="heading">Знахідки атласу</T>
+      <T variant="small">
+        З’являються після першого завершеного уроку у відповідному світі.
+      </T>
+      {worlds.map((world) => {
+        const found = lessons.some(
+          (lesson) =>
+            worldFor(lesson.category).id === world.id &&
+            progress.completed[lesson.id],
+        );
+        return (
+          <Card key={world.id}>
+            <View
+              style={{ flexDirection: "row", gap: 12, alignItems: "center" }}
+            >
+              <Icon
+                name={world.icon}
+                color={found ? c.gold : c.muted}
+                size={30}
+              />
+              <View style={{ flex: 1 }}>
+                <T variant="heading">{world.find}</T>
+                <T variant="small">
+                  {world.title} ·{" "}
+                  {found ? "У твоїй колекції" : "Ще не знайдено"}
+                </T>
+              </View>
+              {found && <Icon name="check" color={c.success} />}
+            </View>
+          </Card>
+        );
+      })}
       <Button
         title="Твої досягнення"
         variant="secondary"

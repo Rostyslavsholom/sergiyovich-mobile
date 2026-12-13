@@ -7,7 +7,7 @@ import { Glass, Icon, T, useTheme } from "../../src/ui";
 import type { IconName } from "../../src/ui/Icon";
 const items: { name: string; label: string; icon: IconName }[] = [
   { name: "index", label: "Сьогодні", icon: "sun" },
-  { name: "discover", label: "Цікаве", icon: "spark" },
+  { name: "discover", label: "Світи", icon: "spark" },
   { name: "games", label: "Ігри", icon: "game" },
   { name: "knowledge", label: "Знання", icon: "book" },
   { name: "progress", label: "Прогрес", icon: "chart" },
@@ -58,20 +58,20 @@ function TabBar({ state, emitter, navigateToTab }: BottomTabBarProps) {
                 alignItems: "center",
                 justifyContent: "center",
                 gap: 5,
-                borderRadius: 23,
+                borderRadius: 15,
                 backgroundColor: selected ? c.soft : "transparent",
               }}
             >
               <Icon
                 name={item.icon}
                 size={22}
-                color={selected ? c.accent : c.muted}
+                color={selected ? c.gold : c.muted}
               />
               <T
                 style={{
                   fontSize: 10,
                   lineHeight: 15,
-                  color: selected ? c.accent : c.muted,
+                  color: selected ? c.gold : c.muted,
                 }}
               >
                 {item.label}

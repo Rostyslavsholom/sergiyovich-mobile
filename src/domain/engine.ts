@@ -144,9 +144,14 @@ export function restoreProgress(raw: string | null): Progress {
       p.session.lessonIndex >= p.session.lessonIds.length ||
       !Number.isInteger(p.session.questionIndex) ||
       p.session.questionIndex < 0 ||
-      !["lesson", "question", "feedback", "result", "done"].includes(
-        p.session.phase,
-      ) ||
+      ![
+        "lesson",
+        "experiment",
+        "question",
+        "feedback",
+        "result",
+        "done",
+      ].includes(p.session.phase) ||
       !["daily", "single", "practice", "game"].includes(p.session.kind) ||
       !p.session.answers ||
       typeof p.session.day !== "string")
@@ -164,6 +169,21 @@ export function restoreProgress(raw: string | null): Progress {
     )
   )
     throw new Error("Некоректні збережені відповіді");
+  if (p.guideEnabled !== undefined && typeof p.guideEnabled !== "boolean")
+    throw new Error("Некоректне налаштування провідника");
+  const experiment = p.session?.experiment;
+  if (
+    (experiment &&
+      (!Number.isInteger(experiment.depth) ||
+        experiment.depth < 0 ||
+        experiment.depth > 3 ||
+        !["red", "blue", "equal", null].includes(experiment.prediction))) ||
+    (p.session?.phase === "experiment" &&
+      (!experiment ||
+        p.session.lessonIds[p.session.lessonIndex] !== "lesson-ocean-blue" ||
+        ["game", "practice"].includes(p.session.kind)))
+  )
+    throw new Error("Некоректний крок досліду");
   return p;
 }
 export function freshProgress(): Progress {

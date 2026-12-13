@@ -1,3 +1,4 @@
+import { AtlasScene } from "../ui/atlas";
 import React, { useState } from "react";
 import { Linking, Share, View } from "react-native";
 import { router, useLocalSearchParams } from "expo-router";
@@ -199,6 +200,24 @@ export function SettingsScreen() {
         </View>
       </Card>
       <Card>
+        <T variant="heading">Ліхтарик-провідник</T>
+        <T variant="small">
+          Короткі підказки поряд із завданнями. Їх можна вимкнути.
+        </T>
+        <View style={{ flexDirection: "row", gap: 8, flexWrap: "wrap" }}>
+          <Chip
+            label="Підказки увімкнено"
+            selected={progress.guideEnabled !== false}
+            onPress={() => dispatch({ type: "guide", enabled: true })}
+          />
+          <Chip
+            label="Без підказок"
+            selected={progress.guideEnabled === false}
+            onPress={() => dispatch({ type: "guide", enabled: false })}
+          />
+        </View>
+      </Card>
+      <Card>
         <T variant="heading">Твої дані</T>
         <T variant="small">
           Прогрес зберігається на цьому пристрої. Облікового запису та хмарної
@@ -238,7 +257,7 @@ export function SettingsScreen() {
         )}
       </Card>
       <T variant="small">
-        Сергійович знає · 0.1.0 · Sprint 1{"\n"}4 демоуроки · без платежів і
+        Сергійович знає · Піксельний атлас{"\n"}4 демоуроки · без платежів і
         сторонньої аналітики
       </T>
     </Screen>
@@ -285,10 +304,10 @@ export function OnboardingScreen() {
   return (
     <Screen>
       <Brand />
-      <Cover kind="space" height={230} />
+      <AtlasScene height={210} />
       <View style={{ gap: 15 }}>
-        <T variant="eyebrow">Ласкаво просимо до цікавості</T>
-        <T variant="title">Маленькі відкриття.{"\n"}Щодня.</T>
+        <T variant="eyebrow">Піксельний атлас · 13+</T>
+        <T variant="title">Твій атлас{"\n"}несподіваного.</T>
         <T>
           Зрозумій знайому річ за кілька хвилин. Перевір себе й дізнайся, чому
           саме так.

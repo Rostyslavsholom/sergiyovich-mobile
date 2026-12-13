@@ -1,0 +1,32 @@
+[
+  {
+    "file": "assets/pixel-atlas/guide.webp",
+    "bytes": 31136,
+    "sha256": "11d4fd0daf59f40de0deccbca83bcdc75d74bb340a540272dbc57d3e9096df1f"
+  },
+  {
+    "file": "assets/pixel-atlas/masters/guide.png",
+    "bytes": 1031407,
+    "sha256": "0a233c066b3c6a80e143c5ae98afda27751e27116ff88a3d7221170b24f88a54"
+  },
+  {
+    "file": "assets/pixel-atlas/masters/observatory.png",
+    "bytes": 2145032,
+    "sha256": "2d181fcca1349a45c66d61348c05b9e15f0ab8ad5a4e21aab168e8ab569547de"
+  },
+  {
+    "file": "assets/pixel-atlas/masters/worlds.png",
+    "bytes": 1938766,
+    "sha256": "681a10889f0f654be37610b8a67879f1e119e13a3f28a8129d30c6d2b382064f"
+  },
+  {
+    "file": "assets/pixel-atlas/observatory.webp",
+    "bytes": 168594,
+    "sha256": "41ab015a228c19079a2ff5b9558435631f9aa2d7665b6623b66329b4de701705"
+  },
+  {
+    "file": "assets/pixel-atlas/worlds.webp",
+    "bytes": 133884,
+    "sha256": "37e4bfb99e81749f86eb4578e78161d3213f012863f42e7b75ce68afcaeff662"
+  }
+]

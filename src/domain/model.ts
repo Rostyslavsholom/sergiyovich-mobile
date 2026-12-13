@@ -22,6 +22,7 @@ export interface Lesson {
   category: string;
   minutes: number;
   cover: "ocean" | "fuel" | "space" | "brain";
+  short: string[];
   paragraphs: string[];
   takeaway: string;
   source: string;
@@ -35,7 +36,8 @@ export interface Session {
   lessonIds: string[];
   lessonIndex: number;
   questionIndex: number;
-  phase: "lesson" | "question" | "feedback" | "result" | "done";
+  phase: "lesson" | "experiment" | "question" | "feedback" | "result" | "done";
+  experiment?: { depth: number; prediction: "red" | "blue" | "equal" | null };
   answers: Record<string, Feedback>;
   kind: "daily" | "single" | "practice" | "game";
   awardedLessonIds: string[];
@@ -45,6 +47,7 @@ export interface Progress {
   onboarded: boolean;
   interests: string[];
   theme: "system" | "dark" | "light";
+  guideEnabled?: boolean;
   saved: string[];
   read: string[];
   completed: Record<string, string>;
