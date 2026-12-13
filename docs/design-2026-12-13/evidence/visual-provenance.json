@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "audience": "13–17 and adults; explicitly clarified by owner",
+  "scope": "Design exploration only; Expo and website not modified",
+  "generator": "built-in image_gen",
+  "assets": [
+    {
+      "file": "assets/learning-journey.png",
+      "sha256": "63000c40167d4a43707fa902e1b7cf18f99290f20d9bb80f00c2863030f3eb39",
+      "bytes": 1905197
+    },
+    {
+      "file": "assets/three-directions.png",
+      "sha256": "a802a8c7cd91f5c895e1caef2a015a4170af85b6a270ab8eb35bd1e19e76732f",
+      "bytes": 2070062
+    }
+  ]
+}
